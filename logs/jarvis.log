@@ -1,0 +1,1980 @@
+2026-04-23 14:50:04,528 | JARVIS.Main | INFO | ============================================================
+2026-04-23 14:50:04,528 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-23 14:50:04,528 | JARVIS.Main | INFO | ============================================================
+2026-04-23 14:50:04,528 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-23 14:50:04,588 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-23 14:50:04,588 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-23 14:50:04,719 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-23 14:50:04,721 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-23 14:50:04,721 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-23 14:50:04,721 | core.tts_engine | INFO |   ─────
+2026-04-23 14:50:04,721 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-23 14:50:04,721 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-23 14:50:04,721 | core.tts_engine | INFO |   ─────
+2026-04-23 14:50:04,721 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-23 14:50:04,721 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-23 14:50:04,721 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-23 14:50:04,721 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-23 14:50:04,721 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-23 14:50:04,878 | core.audio_capture | INFO | Available audio input devices:
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-23 14:50:04,878 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-23 14:50:04,878 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-23 14:50:04,878 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-23 14:50:04,878 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-23 14:50:06,844 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-23 14:50:06,844 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-23 14:50:07,834 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-23 14:50:07,834 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-23 14:50:07,834 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-23 14:50:07,834 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-23 14:50:08,327 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-23 14:50:08,856 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-23 14:50:08,856 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-23 14:50:08,856 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-23 14:50:08,856 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-23 14:50:08,856 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-23 14:50:08,856 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-23 14:50:08,856 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-23 14:50:08,856 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-23 14:50:08,856 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-23 14:50:09,423 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-23 14:50:09,423 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-23 14:50:09,423 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-23 14:50:09,423 | JARVIS.Main | INFO | ============================================================
+2026-04-23 14:50:09,423 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-23 14:50:09,423 | JARVIS.Main | INFO | ============================================================
+2026-04-23 14:50:09,423 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-23 14:50:16,933 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-23 14:50:16,933 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-23 14:50:17,044 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-23 14:50:19,726 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:50:19,728 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:50:19,728 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:50:21,674 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:50:21,685 | core.audio_capture | INFO | ✓ Recorded 30 chunks (2.0 seconds)
+2026-04-23 14:50:21,685 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:50:21,686 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:50:21,686 | core.stt_engine | WARNING | Audio appears to be silence or too quiet — skipping transcription
+2026-04-23 14:50:21,687 | JARVIS.Main | WARNING | Transcription returned empty - no speech detected
+2026-04-23 14:50:21,687 | core.tts_engine | INFO | Speaking: "I'm sorry, I couldn't quite make that out, Sir."
+2026-04-23 14:50:37,572 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:50:37,575 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:50:37,575 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:50:43,417 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:50:43,430 | core.audio_capture | INFO | ✓ Recorded 91 chunks (6.1 seconds)
+2026-04-23 14:50:43,431 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:50:43,431 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:50:43,432 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 14:50:44,451 | core.stt_engine | INFO | ✓ Transcription completed in 1.02s: 'What is the meaning of name Jyoti?'
+2026-04-23 14:50:44,451 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 14:50:44,452 | core.llm_brain | INFO | Processing command: 'What is the meaning of name Jyoti?'
+2026-04-23 14:50:44,452 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 14:50:45,004 | core.llm_brain | INFO | Response generated: 'The name Jyoti, Sir, is of Sanskrit origin, and it...'
+2026-04-23 14:50:45,004 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 14:50:45,005 | core.tts_engine | INFO | Speaking: "The name Jyoti, Sir, is of Sanskrit origin, and it means "li..."
+2026-04-23 14:50:58,208 | JARVIS.Main | INFO | Pipeline complete in 20.63s | Intent: conversation | Command #1
+2026-04-23 14:51:10,306 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:51:10,309 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:51:10,309 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:51:16,280 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:51:16,291 | core.audio_capture | INFO | ✓ Recorded 93 chunks (6.2 seconds)
+2026-04-23 14:51:16,291 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:51:16,291 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:51:16,292 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 14:51:17,003 | core.stt_engine | INFO | ✓ Transcription completed in 0.71s: 'Can you open Chrome for me?'
+2026-04-23 14:51:17,003 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 14:51:17,003 | core.llm_brain | INFO | Processing command: 'Can you open Chrome for me?'
+2026-04-23 14:51:17,003 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 14:51:18,688 | core.llm_brain | INFO | Response generated: 'Launching Chrome now, Sir. Your browser should be ...'
+2026-04-23 14:51:18,689 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 14:51:18,690 | core.tts_engine | INFO | Speaking: "Launching Chrome now, Sir. Your browser should be opening sh..."
+2026-04-23 14:51:24,359 | JARVIS.Main | INFO | Pipeline complete in 14.05s | Intent: conversation | Command #2
+2026-04-23 14:52:23,238 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:52:23,241 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:52:23,242 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:52:25,183 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:52:25,194 | core.audio_capture | INFO | ✓ Recorded 30 chunks (2.0 seconds)
+2026-04-23 14:52:25,194 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:52:25,194 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:52:25,195 | core.stt_engine | WARNING | Audio appears to be silence or too quiet — skipping transcription
+2026-04-23 14:52:25,195 | JARVIS.Main | WARNING | Transcription returned empty - no speech detected
+2026-04-23 14:52:25,196 | core.tts_engine | INFO | Speaking: "I'm sorry, I couldn't quite make that out, Sir."
+2026-04-23 14:52:35,494 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:52:35,496 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:52:35,497 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:52:37,437 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:52:37,449 | core.audio_capture | INFO | ✓ Recorded 30 chunks (2.0 seconds)
+2026-04-23 14:52:37,449 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:52:37,449 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:52:37,450 | core.stt_engine | WARNING | Audio appears to be silence or too quiet — skipping transcription
+2026-04-23 14:52:37,450 | JARVIS.Main | WARNING | Transcription returned empty - no speech detected
+2026-04-23 14:52:37,450 | core.tts_engine | INFO | Speaking: "I'm sorry, I couldn't quite make that out, Sir."
+2026-04-23 14:52:44,157 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'what jarvis'
+2026-04-23 14:52:44,159 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:52:44,159 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:52:46,991 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:52:47,003 | core.audio_capture | INFO | ✓ Recorded 44 chunks (2.9 seconds)
+2026-04-23 14:52:47,004 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:52:47,004 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:52:47,004 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 14:52:47,705 | core.stt_engine | INFO | ✓ Transcription completed in 0.70s: 'What is the date today?'
+2026-04-23 14:52:47,705 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 14:52:47,705 | core.llm_brain | INFO | Processing command: 'What is the date today?'
+2026-04-23 14:52:47,705 | core.llm_brain | INFO | Intent detected: get_datetime, params: {}
+2026-04-23 14:52:48,293 | core.llm_brain | INFO | Response generated: 'I'm afraid I don't have real-time access to the cu...'
+2026-04-23 14:52:48,294 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (get_datetime)
+2026-04-23 14:52:48,294 | core.system_executor | INFO | Executing intent: get_datetime with params: {}
+2026-04-23 14:52:48,294 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 14:52:48,295 | core.tts_engine | INFO | Speaking: "I'm afraid I don't have real-time access to the current date..."
+2026-04-23 14:52:58,819 | JARVIS.Main | INFO | Pipeline complete in 14.66s | Intent: get_datetime | Command #3
+2026-04-23 14:53:07,260 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:53:07,261 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:53:07,262 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:53:12,971 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:53:12,993 | core.audio_capture | INFO | ✓ Recorded 89 chunks (5.9 seconds)
+2026-04-23 14:53:12,993 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:53:12,993 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:53:12,993 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 14:53:13,726 | core.stt_engine | INFO | ✓ Transcription completed in 0.73s: 'What is the latest iPhone present in the market?'
+2026-04-23 14:53:13,726 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 14:53:13,727 | core.llm_brain | INFO | Processing command: 'What is the latest iPhone present in the market?'
+2026-04-23 14:53:13,727 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 14:53:14,488 | core.llm_brain | INFO | Response generated: 'The latest iPhone models available in the market, ...'
+2026-04-23 14:53:14,489 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 14:53:14,489 | core.tts_engine | INFO | Speaking: "The latest iPhone models available in the market, Sir, inclu..."
+2026-04-23 14:53:34,770 | JARVIS.Main | INFO | Pipeline complete in 27.51s | Intent: conversation | Command #4
+2026-04-23 14:53:50,956 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:53:50,959 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:53:50,959 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:53:55,073 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:53:55,085 | core.audio_capture | INFO | ✓ Recorded 64 chunks (4.3 seconds)
+2026-04-23 14:53:55,086 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:53:55,086 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:53:55,086 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 14:53:55,723 | core.stt_engine | INFO | ✓ Transcription completed in 0.64s: 'with the fire of IOT.'
+2026-04-23 14:53:55,723 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 14:53:55,723 | core.llm_brain | INFO | Processing command: 'with the fire of IOT.'
+2026-04-23 14:53:55,723 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 14:53:56,402 | core.llm_brain | INFO | Response generated: 'An intriguing phrase, Sir. The Internet of Things,...'
+2026-04-23 14:53:56,402 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 14:53:56,403 | core.tts_engine | INFO | Speaking: "An intriguing phrase, Sir. The Internet of Things, or IoT, i..."
+2026-04-23 14:54:15,929 | JARVIS.Main | INFO | Pipeline complete in 24.97s | Intent: conversation | Command #5
+2026-04-23 14:54:18,163 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:54:18,167 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:54:18,168 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:54:23,052 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:54:23,064 | core.audio_capture | INFO | ✓ Recorded 76 chunks (5.1 seconds)
+2026-04-23 14:54:23,064 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:54:23,065 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:54:23,065 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 14:54:23,765 | core.stt_engine | INFO | ✓ Transcription completed in 0.70s: 'Who is the father of IOD?'
+2026-04-23 14:54:23,765 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 14:54:23,765 | core.llm_brain | INFO | Processing command: 'Who is the father of IOD?'
+2026-04-23 14:54:23,765 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 14:54:24,427 | core.llm_brain | INFO | Response generated: 'I believe you meant to say IoT, Sir. The term "Int...'
+2026-04-23 14:54:24,427 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 14:54:24,427 | core.tts_engine | INFO | Speaking: "I believe you meant to say IoT, Sir. The term "Internet of T..."
+2026-04-23 14:54:43,349 | JARVIS.Main | INFO | Pipeline complete in 25.18s | Intent: conversation | Command #6
+2026-04-23 14:54:45,838 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 14:54:45,840 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:54:45,841 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:54:55,712 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:54:55,728 | core.audio_capture | INFO | ✓ Recorded 154 chunks (10.3 seconds)
+2026-04-23 14:54:55,728 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:54:55,729 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:54:55,729 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 14:54:56,576 | core.stt_engine | INFO | ✓ Transcription completed in 0.85s: 'Could you make a workout plan for me for my workout?'
+2026-04-23 14:54:56,576 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 14:54:56,576 | core.llm_brain | INFO | Processing command: 'Could you make a workout plan for me for my workout?'
+2026-04-23 14:54:56,576 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 14:54:58,075 | core.llm_brain | INFO | Response generated: 'I'd be happy to help you with a workout plan, Sir....'
+2026-04-23 14:54:58,076 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 14:54:58,076 | core.tts_engine | INFO | Speaking: "I'd be happy to help you with a workout plan, Sir. Before I ..."
+2026-04-23 14:55:18,714 | JARVIS.Main | INFO | Pipeline complete in 32.87s | Intent: conversation | Command #7
+2026-04-23 14:55:57,871 | core.wake_word | INFO | 🚨 Wake word detected: 'jarvis'
+2026-04-23 14:55:57,872 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 14:55:57,872 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 14:56:01,735 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 14:56:01,752 | core.audio_capture | INFO | ✓ Recorded 60 chunks (4.0 seconds)
+2026-04-23 14:56:01,752 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 14:56:01,753 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 14:56:01,754 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 14:56:02,506 | core.stt_engine | INFO | ✓ Transcription completed in 0.75s: 'You can now go over.'
+2026-04-23 14:56:02,506 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 14:56:02,506 | core.llm_brain | INFO | Processing command: 'You can now go over.'
+2026-04-23 14:56:02,506 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 14:56:03,520 | core.llm_brain | INFO | Response generated: 'I'll create a general workout plan for you, Sir. F...'
+2026-04-23 14:56:03,520 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 14:56:03,520 | core.tts_engine | INFO | Speaking: "I'll create a general workout plan for you, Sir. For a well-..."
+2026-04-23 14:56:32,233 | JARVIS.Main | INFO | Pipeline complete in 34.36s | Intent: conversation | Command #8
+2026-04-23 14:59:56,144 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-23 14:59:56,144 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-23 15:00:00,870 | core.wake_word | INFO | Wake word detection stopped
+2026-04-23 15:00:00,870 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-23 15:00:00,870 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-23 15:00:00,870 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-23 15:00:00,870 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-23 15:00:00,870 | JARVIS.Main | INFO |   Duration: 9.9 minutes
+2026-04-23 15:00:00,870 | JARVIS.Main | INFO |   Wake words detected: 11
+2026-04-23 15:00:00,870 | JARVIS.Main | INFO |   Commands processed: 8
+2026-04-23 15:00:00,870 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-23 15:00:00,870 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-23 16:35:44,478 | JARVIS.Main | INFO | ============================================================
+2026-04-23 16:35:44,480 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-23 16:35:44,480 | JARVIS.Main | INFO | ============================================================
+2026-04-23 16:35:44,480 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-23 16:35:44,675 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-23 16:35:44,675 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-23 16:35:44,930 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-23 16:35:44,930 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-23 16:35:44,930 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-23 16:35:44,930 | core.tts_engine | INFO |   ─────
+2026-04-23 16:35:44,930 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-23 16:35:44,930 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-23 16:35:44,930 | core.tts_engine | INFO |   ─────
+2026-04-23 16:35:44,930 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-23 16:35:44,938 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-23 16:35:44,939 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-23 16:35:44,939 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-23 16:35:44,939 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-23 16:35:45,142 | core.audio_capture | INFO | Available audio input devices:
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-23 16:35:45,142 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-23 16:35:45,142 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-23 16:35:45,142 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-23 16:35:45,142 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-23 16:35:48,812 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-23 16:35:48,812 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-23 16:35:50,742 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-23 16:35:50,743 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-23 16:35:50,743 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-23 16:35:50,743 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-23 16:35:51,888 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-23 16:35:52,489 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-23 16:35:52,489 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-23 16:35:52,489 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-23 16:35:52,489 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-23 16:35:52,489 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-23 16:35:52,489 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-23 16:35:52,489 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-23 16:35:52,489 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-23 16:35:52,496 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-23 16:35:53,523 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-23 16:35:53,523 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-23 16:35:53,523 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-23 16:35:53,523 | JARVIS.Main | INFO | ============================================================
+2026-04-23 16:35:53,523 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-23 16:35:53,523 | JARVIS.Main | INFO | ============================================================
+2026-04-23 16:35:53,523 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-23 16:36:01,512 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-23 16:36:01,512 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-23 16:36:01,661 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-23 16:36:12,309 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 16:36:12,312 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:36:12,313 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:36:16,427 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:36:16,439 | core.audio_capture | INFO | ✓ Recorded 64 chunks (4.3 seconds)
+2026-04-23 16:36:16,440 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:36:16,440 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:36:16,455 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 16:36:18,064 | core.stt_engine | INFO | ✓ Transcription completed in 1.62s: 'Open Chrome.'
+2026-04-23 16:36:18,064 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 16:36:18,064 | core.llm_brain | INFO | Processing command: 'Open Chrome.'
+2026-04-23 16:36:18,065 | core.llm_brain | INFO | Intent detected: open_app, params: {'app_name': 'chrome.'}
+2026-04-23 16:36:18,386 | core.llm_brain | INFO | Response generated: 'Launching Chrome now, Sir....'
+2026-04-23 16:36:18,386 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-23 16:36:18,387 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'chrome.'}
+2026-04-23 16:36:18,416 | core.system_executor | INFO | ✓ Launched: chrome (C:\Program Files\Google\Chrome\Application\chrome.exe)
+2026-04-23 16:36:18,417 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 16:36:18,417 | core.tts_engine | INFO | Speaking: "Launching Chrome now, Sir."
+2026-04-23 16:36:22,057 | JARVIS.Main | INFO | Pipeline complete in 9.74s | Intent: open_app | Command #1
+2026-04-23 16:36:30,884 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 16:36:30,889 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:36:30,889 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:36:36,739 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:36:36,753 | core.audio_capture | INFO | ✓ Recorded 91 chunks (6.1 seconds)
+2026-04-23 16:36:36,753 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:36:36,753 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:36:36,755 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 16:36:37,896 | core.stt_engine | INFO | ✓ Transcription completed in 1.14s: 'Open Chrome and search for today's IPL match.'
+2026-04-23 16:36:37,896 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 16:36:37,897 | core.llm_brain | INFO | Processing command: 'Open Chrome and search for today's IPL match.'
+2026-04-23 16:36:37,897 | core.llm_brain | INFO | Intent detected: open_app, params: {'app_name': "chrome and search for today's ipl match."}
+2026-04-23 16:36:38,366 | core.llm_brain | INFO | Response generated: 'I'm opening Chrome and navigating to a search engi...'
+2026-04-23 16:36:38,368 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-23 16:36:38,368 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': "chrome and search for today's ipl match."}
+2026-04-23 16:36:38,372 | core.system_executor | INFO | ✓ Launched: chrome (C:\Program Files\Google\Chrome\Application\chrome.exe)
+2026-04-23 16:36:38,372 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 16:36:38,372 | core.tts_engine | INFO | Speaking: "I'm opening Chrome and navigating to a search engine, Sir. I..."
+2026-04-23 16:36:49,164 | JARVIS.Main | INFO | Pipeline complete in 18.28s | Intent: open_app | Command #2
+2026-04-23 16:37:04,617 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 16:37:04,620 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:37:04,620 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:37:06,567 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:37:06,584 | core.audio_capture | INFO | ✓ Recorded 30 chunks (2.0 seconds)
+2026-04-23 16:37:06,585 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:37:06,585 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:37:06,586 | core.stt_engine | WARNING | Audio appears to be silence or too quiet — skipping transcription
+2026-04-23 16:37:06,587 | JARVIS.Main | WARNING | Transcription returned empty - no speech detected
+2026-04-23 16:37:06,587 | core.tts_engine | INFO | Speaking: "I'm sorry, I couldn't quite make that out, Sir."
+2026-04-23 16:37:42,745 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 16:37:42,751 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:37:42,752 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:37:44,696 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:37:44,709 | core.audio_capture | INFO | ✓ Recorded 30 chunks (2.0 seconds)
+2026-04-23 16:37:44,709 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:37:44,710 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:37:44,710 | core.stt_engine | WARNING | Audio appears to be silence or too quiet — skipping transcription
+2026-04-23 16:37:44,710 | JARVIS.Main | WARNING | Transcription returned empty - no speech detected
+2026-04-23 16:37:44,711 | core.tts_engine | INFO | Speaking: "I'm sorry, I couldn't quite make that out, Sir."
+2026-04-23 16:37:53,465 | core.wake_word | INFO | 🚨 Wake word detected: 'his says for today they build matt jarvis'
+2026-04-23 16:37:53,466 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:37:53,468 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:37:55,406 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:37:55,417 | core.audio_capture | INFO | ✓ Recorded 30 chunks (2.0 seconds)
+2026-04-23 16:37:55,418 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:37:55,418 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:37:55,419 | core.stt_engine | WARNING | Audio appears to be silence or too quiet — skipping transcription
+2026-04-23 16:37:55,419 | JARVIS.Main | WARNING | Transcription returned empty - no speech detected
+2026-04-23 16:37:55,420 | core.tts_engine | INFO | Speaking: "I'm sorry, I couldn't quite make that out, Sir."
+2026-04-23 16:38:03,522 | core.wake_word | INFO | 🚨 Wake word detected (partial): 'jarvis'
+2026-04-23 16:38:03,525 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:38:03,526 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:38:07,577 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:38:07,590 | core.audio_capture | INFO | ✓ Recorded 63 chunks (4.2 seconds)
+2026-04-23 16:38:07,591 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:38:07,591 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:38:07,592 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 16:38:08,707 | core.stt_engine | INFO | ✓ Transcription completed in 1.12s: 'Such what would it be if it match?'
+2026-04-23 16:38:08,707 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 16:38:08,707 | core.llm_brain | INFO | Processing command: 'Such what would it be if it match?'
+2026-04-23 16:38:08,708 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 16:38:09,265 | core.llm_brain | INFO | Response generated: 'I assume you meant to ask "What would it be if it'...'
+2026-04-23 16:38:09,265 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 16:38:09,266 | core.tts_engine | INFO | Speaking: "I assume you meant to ask "What would it be if it's a match,..."
+2026-04-23 16:38:21,788 | JARVIS.Main | INFO | Pipeline complete in 18.26s | Intent: conversation | Command #3
+2026-04-23 16:38:33,426 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-23 16:38:33,426 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-23 16:38:38,386 | core.wake_word | INFO | Wake word detection stopped
+2026-04-23 16:38:38,386 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-23 16:38:38,386 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-23 16:38:38,386 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-23 16:38:38,386 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-23 16:38:38,386 | JARVIS.Main | INFO |   Duration: 2.9 minutes
+2026-04-23 16:38:38,386 | JARVIS.Main | INFO |   Wake words detected: 6
+2026-04-23 16:38:38,386 | JARVIS.Main | INFO |   Commands processed: 3
+2026-04-23 16:38:38,386 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-23 16:38:38,386 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-23 16:44:48,660 | JARVIS.Main | INFO | ============================================================
+2026-04-23 16:44:48,660 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-23 16:44:48,660 | JARVIS.Main | INFO | ============================================================
+2026-04-23 16:44:48,660 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-23 16:44:48,740 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-23 16:44:48,740 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-23 16:44:49,029 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-23 16:44:49,031 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-23 16:44:49,031 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-23 16:44:49,031 | core.tts_engine | INFO |   ─────
+2026-04-23 16:44:49,031 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-23 16:44:49,031 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-23 16:44:49,031 | core.tts_engine | INFO |   ─────
+2026-04-23 16:44:49,031 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-23 16:44:49,031 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-23 16:44:49,031 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-23 16:44:49,031 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-23 16:44:49,031 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-23 16:44:49,252 | core.audio_capture | INFO | Available audio input devices:
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-23 16:44:49,252 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-23 16:44:49,252 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-23 16:44:49,252 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-23 16:44:49,252 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-23 16:44:52,862 | core.stt_engine | INFO | Loading Whisper 'tiny' model...
+2026-04-23 16:44:52,870 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-23 16:45:04,175 | core.stt_engine | INFO | ✓ Whisper 'tiny' model loaded and ready
+2026-04-23 16:45:04,175 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-23 16:45:04,176 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-23 16:45:04,176 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-23 16:45:04,905 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-23 16:45:05,321 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-23 16:45:05,321 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-23 16:45:05,321 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-23 16:45:05,321 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-23 16:45:05,321 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-23 16:45:05,321 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-23 16:45:05,321 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-23 16:45:05,321 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-23 16:45:05,321 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-23 16:45:06,152 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-23 16:45:06,152 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-23 16:45:06,152 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-23 16:45:06,152 | JARVIS.Main | INFO | ============================================================
+2026-04-23 16:45:06,152 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-23 16:45:06,152 | JARVIS.Main | INFO | ============================================================
+2026-04-23 16:45:06,152 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-23 16:45:14,146 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-23 16:45:14,146 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-23 16:45:14,279 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-23 16:45:15,997 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 16:45:16,010 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:45:16,010 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:45:20,392 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:45:20,409 | core.audio_capture | INFO | ✓ Recorded 68 chunks (4.5 seconds)
+2026-04-23 16:45:20,410 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:45:20,410 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:45:20,415 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 16:45:21,508 | core.stt_engine | INFO | ✓ Transcription completed in 1.10s: 'What did you get rid of the long chop?'
+2026-04-23 16:45:21,509 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 16:45:21,509 | core.llm_brain | INFO | Processing command: 'What did you get rid of the long chop?'
+2026-04-23 16:45:21,509 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 16:45:22,094 | core.llm_brain | INFO | Response generated: 'I'm afraid that falls outside my current informati...'
+2026-04-23 16:45:22,095 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 16:45:22,096 | core.tts_engine | INFO | Speaking: "I'm afraid that falls outside my current information, Sir."
+2026-04-23 16:45:26,984 | JARVIS.Main | INFO | Pipeline complete in 10.97s | Intent: conversation | Command #1
+2026-04-23 16:45:29,244 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 16:45:29,248 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:45:29,248 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:45:34,076 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:45:34,088 | core.audio_capture | INFO | ✓ Recorded 75 chunks (5.0 seconds)
+2026-04-23 16:45:34,089 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:45:34,089 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:45:34,090 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 16:45:34,566 | core.stt_engine | INFO | ✓ Transcription completed in 0.48s: 'What does the capital of Japan?'
+2026-04-23 16:45:34,567 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 16:45:34,567 | core.llm_brain | INFO | Processing command: 'What does the capital of Japan?'
+2026-04-23 16:45:34,567 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 16:45:34,980 | core.llm_brain | INFO | Response generated: 'The capital of Japan is Tokyo, Sir. Shall I elabor...'
+2026-04-23 16:45:34,981 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 16:45:34,981 | core.tts_engine | INFO | Speaking: "The capital of Japan is Tokyo, Sir. Shall I elaborate on its..."
+2026-04-23 16:45:42,008 | JARVIS.Main | INFO | Pipeline complete in 12.76s | Intent: conversation | Command #2
+2026-04-23 16:45:48,881 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 16:45:48,882 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:45:48,882 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:45:53,070 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:45:53,082 | core.audio_capture | INFO | ✓ Recorded 65 chunks (4.3 seconds)
+2026-04-23 16:45:53,083 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:45:53,083 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:45:53,084 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 16:45:53,574 | core.stt_engine | INFO | ✓ Transcription completed in 0.49s: 'Can you open Chrome for me?'
+2026-04-23 16:45:53,575 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 16:45:53,575 | core.llm_brain | INFO | Processing command: 'Can you open Chrome for me?'
+2026-04-23 16:45:53,575 | core.llm_brain | INFO | App launch detected: 'chrome ?'
+2026-04-23 16:45:53,576 | core.llm_brain | INFO | Intent detected: open_app, params: {'app_name': 'chrome ?'}
+2026-04-23 16:45:54,237 | core.llm_brain | INFO | Response generated: 'Launching Chrome now, Sir....'
+2026-04-23 16:45:54,237 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-23 16:45:54,238 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'chrome ?'}
+2026-04-23 16:45:54,252 | core.system_executor | INFO | ✓ Launched: chrome (C:\Program Files\Google\Chrome\Application\chrome.exe)
+2026-04-23 16:45:54,256 | JARVIS.Main | INFO | System execution result: Launching chrome, Sir.
+2026-04-23 16:45:54,256 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 16:45:54,257 | core.tts_engine | INFO | Speaking: "Launching Chrome now, Sir."
+2026-04-23 16:45:57,990 | JARVIS.Main | INFO | Pipeline complete in 9.11s | Intent: open_app | Command #3
+2026-04-23 16:46:12,703 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 16:46:12,705 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:46:12,705 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:46:16,503 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:46:16,514 | core.audio_capture | INFO | ✓ Recorded 59 chunks (3.9 seconds)
+2026-04-23 16:46:16,515 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:46:16,515 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:46:16,516 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 16:46:17,014 | core.stt_engine | INFO | ✓ Transcription completed in 0.50s: 'What is today's date?'
+2026-04-23 16:46:17,015 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 16:46:17,015 | core.llm_brain | INFO | Processing command: 'What is today's date?'
+2026-04-23 16:46:17,015 | core.llm_brain | INFO | Intent detected: get_datetime, params: {}
+2026-04-23 16:46:17,601 | core.llm_brain | INFO | Response generated: 'I don't have access to real-time information, Sir....'
+2026-04-23 16:46:17,601 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (get_datetime)
+2026-04-23 16:46:17,602 | core.system_executor | INFO | Executing intent: get_datetime with params: {}
+2026-04-23 16:46:17,602 | JARVIS.Main | INFO | System execution result: Thursday, the 23rd of April, 2026, at 04:46 PM
+2026-04-23 16:46:17,602 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 16:46:17,603 | core.tts_engine | INFO | Speaking: "Thursday, the 23rd of April, 2026, at 04:46 PM, Sir."
+2026-04-23 16:46:25,067 | JARVIS.Main | INFO | Pipeline complete in 12.36s | Intent: get_datetime | Command #4
+2026-04-23 16:46:32,825 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 16:46:32,829 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:46:32,829 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:46:37,789 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:46:37,802 | core.audio_capture | INFO | ✓ Recorded 77 chunks (5.1 seconds)
+2026-04-23 16:46:37,802 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:46:37,802 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:46:37,803 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 16:46:38,323 | core.stt_engine | INFO | ✓ Transcription completed in 0.52s: 'search for today's Ipil match.'
+2026-04-23 16:46:38,324 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 16:46:38,324 | core.llm_brain | INFO | Processing command: 'search for today's Ipil match.'
+2026-04-23 16:46:38,324 | core.llm_brain | INFO | Intent detected: web_search, params: {'query': "today's ipil match."}
+2026-04-23 16:46:38,699 | core.llm_brain | INFO | Response generated: 'I'm afraid that falls outside my current informati...'
+2026-04-23 16:46:38,699 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (web_search)
+2026-04-23 16:46:38,699 | core.system_executor | INFO | Executing intent: web_search with params: {'query': "today's ipil match."}
+2026-04-23 16:46:38,951 | core.system_executor | INFO | ✓ Opened search for: today's ipil match.
+2026-04-23 16:46:38,952 | JARVIS.Main | INFO | System execution result: Opening a search for 'today's ipil match.', Sir.
+2026-04-23 16:46:38,952 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 16:46:38,953 | core.tts_engine | INFO | Speaking: "I'm afraid that falls outside my current information, Sir."
+2026-04-23 16:46:44,334 | JARVIS.Main | INFO | Pipeline complete in 11.51s | Intent: web_search | Command #5
+2026-04-23 16:47:21,849 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 16:47:21,855 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:47:21,855 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:47:23,808 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:47:23,825 | core.audio_capture | INFO | ✓ Recorded 30 chunks (2.0 seconds)
+2026-04-23 16:47:23,826 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:47:23,826 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:47:23,827 | core.stt_engine | WARNING | Audio appears to be silence or too quiet — skipping transcription
+2026-04-23 16:47:23,827 | JARVIS.Main | WARNING | Transcription returned empty - no speech detected
+2026-04-23 16:47:23,828 | core.tts_engine | INFO | Speaking: "I'm sorry, I couldn't quite make that out, Sir."
+2026-04-23 16:47:33,136 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 16:47:33,141 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 16:47:33,141 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 16:47:35,090 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 16:47:35,105 | core.audio_capture | INFO | ✓ Recorded 30 chunks (2.0 seconds)
+2026-04-23 16:47:35,106 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 16:47:35,106 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 16:47:35,107 | core.stt_engine | WARNING | Audio appears to be silence or too quiet — skipping transcription
+2026-04-23 16:47:35,107 | JARVIS.Main | WARNING | Transcription returned empty - no speech detected
+2026-04-23 16:47:35,108 | core.tts_engine | INFO | Speaking: "I'm sorry, I couldn't quite make that out, Sir."
+2026-04-23 16:47:51,704 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-23 16:47:51,704 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-23 16:47:56,659 | core.wake_word | INFO | Wake word detection stopped
+2026-04-23 16:47:56,659 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-23 16:47:56,659 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-23 16:47:56,659 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-23 16:47:56,659 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-23 16:47:56,659 | JARVIS.Main | INFO |   Duration: 3.1 minutes
+2026-04-23 16:47:56,659 | JARVIS.Main | INFO |   Wake words detected: 7
+2026-04-23 16:47:56,659 | JARVIS.Main | INFO |   Commands processed: 5
+2026-04-23 16:47:56,659 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-23 16:47:56,659 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-23 17:12:13,677 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:12:13,677 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-23 17:12:13,677 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:12:13,677 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-23 17:12:13,783 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-23 17:12:13,783 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-23 17:12:14,049 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-23 17:12:14,051 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-23 17:12:14,051 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-23 17:12:14,051 | core.tts_engine | INFO |   ─────
+2026-04-23 17:12:14,051 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-23 17:12:14,051 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-23 17:12:14,053 | core.tts_engine | INFO |   ─────
+2026-04-23 17:12:14,053 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-23 17:12:14,078 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-23 17:12:14,088 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-23 17:12:14,088 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-23 17:12:14,090 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-23 17:12:14,309 | core.audio_capture | INFO | Available audio input devices:
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-23 17:12:14,309 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-23 17:12:14,309 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-23 17:12:14,309 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-23 17:12:14,309 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-23 17:12:17,925 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-23 17:12:17,925 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-23 17:12:19,793 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-23 17:12:19,793 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-23 17:12:19,793 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-23 17:12:19,793 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-23 17:12:20,835 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-23 17:12:21,392 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-23 17:12:21,392 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-23 17:12:21,392 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-23 17:12:21,392 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-23 17:12:21,392 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-23 17:12:21,392 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-23 17:12:21,392 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-23 17:12:21,392 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-23 17:12:21,392 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-23 17:12:22,411 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-23 17:12:22,411 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-23 17:12:22,411 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-23 17:12:22,411 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:12:22,411 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-23 17:12:22,411 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:12:22,414 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-23 17:12:30,387 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-23 17:12:30,387 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-23 17:12:30,591 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-23 17:12:37,046 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:12:37,252 | JARVIS.Main | ERROR | Pipeline error: cannot access local variable 'time' where it is not associated with a value
+2026-04-23 17:12:37,253 | core.tts_engine | INFO | Speaking: "I apologize, Sir. I encountered an error processing that req..."
+2026-04-23 17:12:45,938 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:12:46,107 | JARVIS.Main | ERROR | Pipeline error: cannot access local variable 'time' where it is not associated with a value
+2026-04-23 17:12:46,107 | core.tts_engine | INFO | Speaking: "I apologize, Sir. I encountered an error processing that req..."
+2026-04-23 17:13:03,934 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:13:04,104 | JARVIS.Main | ERROR | Pipeline error: cannot access local variable 'time' where it is not associated with a value
+2026-04-23 17:13:04,104 | core.tts_engine | INFO | Speaking: "I apologize, Sir. I encountered an error processing that req..."
+2026-04-23 17:13:18,988 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-23 17:13:18,989 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-23 17:13:23,908 | core.wake_word | INFO | Wake word detection stopped
+2026-04-23 17:13:23,908 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-23 17:13:23,910 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-23 17:13:23,910 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-23 17:13:23,910 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-23 17:13:23,910 | JARVIS.Main | INFO |   Duration: 1.2 minutes
+2026-04-23 17:13:23,910 | JARVIS.Main | INFO |   Wake words detected: 3
+2026-04-23 17:13:23,910 | JARVIS.Main | INFO |   Commands processed: 0
+2026-04-23 17:13:23,912 | JARVIS.Main | INFO |   Errors encountered: 3
+2026-04-23 17:13:23,912 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-23 17:27:13,532 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:27:13,532 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-23 17:27:13,532 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:27:13,532 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-23 17:27:13,639 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-23 17:27:13,639 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-23 17:27:14,001 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-23 17:27:14,007 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-23 17:27:14,007 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-23 17:27:14,007 | core.tts_engine | INFO |   ─────
+2026-04-23 17:27:14,007 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-23 17:27:14,008 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-23 17:27:14,008 | core.tts_engine | INFO |   ─────
+2026-04-23 17:27:14,008 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-23 17:27:14,015 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-23 17:27:14,015 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-23 17:27:14,015 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-23 17:27:14,015 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-23 17:27:14,267 | core.audio_capture | INFO | Available audio input devices:
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-23 17:27:14,267 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-23 17:27:14,267 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-23 17:27:14,267 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-23 17:27:14,267 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-23 17:27:18,176 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-23 17:27:18,176 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-23 17:27:20,442 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-23 17:27:20,442 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-23 17:27:20,444 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-23 17:27:20,444 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-23 17:27:21,341 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-23 17:27:22,000 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-23 17:27:22,000 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-23 17:27:22,000 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-23 17:27:22,000 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-23 17:27:22,000 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-23 17:27:22,000 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-23 17:27:22,000 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-23 17:27:22,000 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-23 17:27:22,000 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-23 17:27:22,919 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-23 17:27:22,919 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-23 17:27:22,919 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-23 17:27:22,919 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:27:22,919 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-23 17:27:22,919 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:27:22,919 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-23 17:27:31,082 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-23 17:27:31,082 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-23 17:27:31,289 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-23 17:27:34,293 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:27:34,466 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:27:34,867 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:27:39,250 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:27:39,268 | core.audio_capture | INFO | ✓ Recorded 68 chunks (4.5 seconds)
+2026-04-23 17:27:39,268 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:27:39,269 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:27:39,274 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:27:40,926 | core.stt_engine | INFO | ✓ Transcription completed in 1.66s: 'What is the capitol of Australia?'
+2026-04-23 17:27:40,926 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:27:40,926 | core.llm_brain | INFO | Processing command: 'What is the capitol of Australia?'
+2026-04-23 17:27:40,927 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:27:41,355 | core.llm_brain | INFO | Response generated: 'Canberra, Sir....'
+2026-04-23 17:27:41,355 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:27:41,356 | core.tts_engine | INFO | Speaking: "Canberra, Sir."
+2026-04-23 17:27:44,528 | JARVIS.Main | INFO | Pipeline complete in 10.06s | Intent: conversation | Command #1
+2026-04-23 17:28:18,018 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:28:18,177 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:28:18,578 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:28:22,826 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:28:22,839 | core.audio_capture | INFO | ✓ Recorded 66 chunks (4.4 seconds)
+2026-04-23 17:28:22,839 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:28:22,839 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:28:22,840 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:28:23,931 | core.stt_engine | INFO | ✓ Transcription completed in 1.09s: 'Can you open a notebook for me?'
+2026-04-23 17:28:23,932 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:28:23,932 | core.llm_brain | INFO | Processing command: 'Can you open a notebook for me?'
+2026-04-23 17:28:23,932 | core.llm_brain | INFO | App launch detected: 'a notebook ?'
+2026-04-23 17:28:23,932 | core.llm_brain | INFO | Intent detected: open_app, params: {'app_name': 'a notebook ?'}
+2026-04-23 17:28:24,319 | core.llm_brain | INFO | Response generated: 'Opening a digital notebook now, Sir....'
+2026-04-23 17:28:24,320 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-23 17:28:24,320 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'a notebook ?'}
+2026-04-23 17:28:24,320 | JARVIS.Main | WARNING | System execution failed for intent: open_app
+2026-04-23 17:28:24,321 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:28:24,322 | core.tts_engine | INFO | Speaking: "I'm afraid 'a notebook ?' is not in my authorized applicatio..."
+2026-04-23 17:28:31,074 | JARVIS.Main | INFO | Pipeline complete in 12.90s | Intent: open_app | Command #2
+2026-04-23 17:28:39,183 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:28:39,344 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:28:39,745 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:28:44,059 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:28:44,071 | core.audio_capture | INFO | ✓ Recorded 67 chunks (4.5 seconds)
+2026-04-23 17:28:44,071 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:28:44,071 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:28:44,072 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:28:45,090 | core.stt_engine | INFO | ✓ Transcription completed in 1.02s: 'search for today's cricket score'
+2026-04-23 17:28:45,091 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:28:45,091 | core.llm_brain | INFO | Processing command: 'search for today's cricket score'
+2026-04-23 17:28:45,091 | core.llm_brain | INFO | Intent detected: web_search, params: {'query': "today's cricket score"}
+2026-04-23 17:28:45,632 | core.llm_brain | INFO | Response generated: 'I'm accessing the latest sports updates, Sir. The ...'
+2026-04-23 17:28:45,632 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (web_search)
+2026-04-23 17:28:45,632 | core.system_executor | INFO | Executing intent: web_search with params: {'query': "today's cricket score"}
+2026-04-23 17:28:45,847 | core.system_executor | INFO | ✓ Opened search for: today's cricket score
+2026-04-23 17:28:45,848 | JARVIS.Main | INFO | System execution result: Opening a search for 'today's cricket score', Sir.
+2026-04-23 17:28:45,848 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:28:45,848 | core.tts_engine | INFO | Speaking: "Opening a search for 'today's cricket score', Sir., Sir."
+2026-04-23 17:28:51,640 | JARVIS.Main | INFO | Pipeline complete in 12.30s | Intent: web_search | Command #3
+2026-04-23 17:29:35,913 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:29:36,072 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:29:36,473 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:29:41,420 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:29:41,437 | core.audio_capture | INFO | ✓ Recorded 77 chunks (5.1 seconds)
+2026-04-23 17:29:41,438 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:29:41,438 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:29:41,439 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:29:42,595 | core.stt_engine | INFO | ✓ Transcription completed in 1.16s: 'What do you think we can win today's IPL match?'
+2026-04-23 17:29:42,596 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:29:42,596 | core.llm_brain | INFO | Processing command: 'What do you think we can win today's IPL match?'
+2026-04-23 17:29:42,596 | core.llm_brain | INFO | Intent detected: get_datetime, params: {}
+2026-04-23 17:29:43,152 | core.llm_brain | INFO | Response generated: 'I can provide you with the current team statistics...'
+2026-04-23 17:29:43,152 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (get_datetime)
+2026-04-23 17:29:43,152 | core.system_executor | INFO | Executing intent: get_datetime with params: {}
+2026-04-23 17:29:43,153 | JARVIS.Main | INFO | System execution result: Thursday, the 23rd of April, 2026, at 05:29 PM
+2026-04-23 17:29:43,153 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:29:43,154 | core.tts_engine | INFO | Speaking: "Thursday, the 23rd of April, 2026, at 05:29 PM, Sir."
+2026-04-23 17:29:50,758 | JARVIS.Main | INFO | Pipeline complete in 14.69s | Intent: get_datetime | Command #4
+2026-04-23 17:30:11,293 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:30:11,454 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:30:11,854 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:30:15,785 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:30:15,803 | core.audio_capture | INFO | ✓ Recorded 61 chunks (4.1 seconds)
+2026-04-23 17:30:15,803 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:30:15,804 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:30:15,804 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:30:16,836 | core.stt_engine | INFO | ✓ Transcription completed in 1.03s: 'Tell me about the Eiffel Tower.'
+2026-04-23 17:30:16,837 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:30:16,837 | core.llm_brain | INFO | Processing command: 'Tell me about the Eiffel Tower.'
+2026-04-23 17:30:16,837 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:30:18,037 | core.llm_brain | INFO | Response generated: 'The Eiffel Tower is a renowned iron lattice tower ...'
+2026-04-23 17:30:18,038 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:30:18,038 | core.tts_engine | INFO | Speaking: "The Eiffel Tower is a renowned iron lattice tower located in..."
+2026-04-23 17:30:34,385 | JARVIS.Main | INFO | Pipeline complete in 22.93s | Intent: conversation | Command #5
+2026-04-23 17:30:37,774 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-23 17:30:37,774 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-23 17:30:42,671 | core.wake_word | INFO | Wake word detection stopped
+2026-04-23 17:30:42,671 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-23 17:30:42,671 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-23 17:30:42,671 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-23 17:30:42,671 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-23 17:30:42,671 | JARVIS.Main | INFO |   Duration: 3.5 minutes
+2026-04-23 17:30:42,671 | JARVIS.Main | INFO |   Wake words detected: 5
+2026-04-23 17:30:42,671 | JARVIS.Main | INFO |   Commands processed: 5
+2026-04-23 17:30:42,671 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-23 17:30:42,671 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-23 17:40:10,538 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:40:10,538 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-23 17:40:10,538 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:40:10,538 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-23 17:40:10,711 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-23 17:40:10,711 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-23 17:40:10,998 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-23 17:40:10,998 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-23 17:40:10,998 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-23 17:40:10,998 | core.tts_engine | INFO |   ─────
+2026-04-23 17:40:10,998 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-23 17:40:10,998 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-23 17:40:10,998 | core.tts_engine | INFO |   ─────
+2026-04-23 17:40:10,998 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-23 17:40:11,009 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-23 17:40:11,009 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-23 17:40:11,009 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-23 17:40:11,009 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-23 17:40:11,205 | core.audio_capture | INFO | Available audio input devices:
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-23 17:40:11,205 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-23 17:40:11,205 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-23 17:40:11,205 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-23 17:40:11,205 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-23 17:40:14,578 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-23 17:40:14,578 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-23 17:40:16,194 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-23 17:40:16,194 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-23 17:40:16,194 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-23 17:40:16,194 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-23 17:40:16,935 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-23 17:40:17,745 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-23 17:40:17,745 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-23 17:40:17,745 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-23 17:40:17,745 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-23 17:40:17,745 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-23 17:40:17,745 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-23 17:40:17,745 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-23 17:40:17,745 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-23 17:40:17,745 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-23 17:40:18,520 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-23 17:40:18,520 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-23 17:40:18,520 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-23 17:40:18,520 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:40:18,520 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-23 17:40:18,520 | JARVIS.Main | INFO | ============================================================
+2026-04-23 17:40:18,520 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-23 17:40:26,455 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-23 17:40:26,455 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-23 17:40:26,593 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-23 17:40:28,677 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:40:28,871 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:40:29,272 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:40:33,330 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:40:33,342 | core.audio_capture | INFO | ✓ Recorded 63 chunks (4.2 seconds)
+2026-04-23 17:40:33,342 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:40:33,343 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:40:33,351 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:40:34,972 | core.stt_engine | INFO | ✓ Transcription completed in 1.63s: 'What is the capital of India?'
+2026-04-23 17:40:34,972 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:40:34,973 | core.llm_brain | INFO | Processing command: 'What is the capital of India?'
+2026-04-23 17:40:34,973 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:40:35,803 | core.llm_brain | INFO | Response generated: 'New Delhi, Sir....'
+2026-04-23 17:40:35,803 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:40:35,804 | core.tts_engine | INFO | Speaking: "New Delhi, Sir."
+2026-04-23 17:40:38,815 | JARVIS.Main | INFO | Pipeline complete in 9.94s | Intent: conversation | Command #1
+2026-04-23 17:40:40,440 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:40:40,604 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:40:41,005 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:40:45,630 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:40:45,643 | core.audio_capture | INFO | ✓ Recorded 72 chunks (4.8 seconds)
+2026-04-23 17:40:45,644 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:40:45,644 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:40:45,645 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:40:46,862 | core.stt_engine | INFO | ✓ Transcription completed in 1.22s: 'Tell me about today's cricket score.'
+2026-04-23 17:40:46,862 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:40:46,862 | core.llm_brain | INFO | Processing command: 'Tell me about today's cricket score.'
+2026-04-23 17:40:46,863 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:40:47,319 | core.llm_brain | INFO | Response generated: 'I'm afraid that falls outside my current informati...'
+2026-04-23 17:40:47,319 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:40:47,320 | core.tts_engine | INFO | Speaking: "I'm afraid that falls outside my current information, Sir. H..."
+2026-04-23 17:41:02,542 | JARVIS.Main | INFO | Pipeline complete in 21.94s | Intent: conversation | Command #2
+2026-04-23 17:41:42,741 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:41:42,897 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:41:43,298 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:41:47,355 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:41:47,371 | core.audio_capture | INFO | ✓ Recorded 63 chunks (4.2 seconds)
+2026-04-23 17:41:47,372 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:41:47,372 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:41:47,373 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:41:48,373 | core.stt_engine | INFO | ✓ Transcription completed in 1.00s: 'search for today's cricket score'
+2026-04-23 17:41:48,374 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:41:48,374 | core.llm_brain | INFO | Processing command: 'search for today's cricket score'
+2026-04-23 17:41:48,374 | core.llm_brain | INFO | Intent detected: web_search, params: {'query': "today's cricket score"}
+2026-04-23 17:41:48,975 | core.llm_brain | INFO | Response generated: 'I'm accessing the latest sports news, Sir. Unfortu...'
+2026-04-23 17:41:48,975 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (web_search)
+2026-04-23 17:41:48,976 | core.system_executor | INFO | Executing intent: web_search with params: {'query': "today's cricket score"}
+2026-04-23 17:41:49,167 | core.system_executor | INFO | ✓ Opened search for: today's cricket score
+2026-04-23 17:41:49,167 | JARVIS.Main | INFO | System execution result: Opening a search for 'today's cricket score', Sir.
+2026-04-23 17:41:49,168 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:41:49,168 | core.tts_engine | INFO | Speaking: "Opening a search for 'today's cricket score', Sir."
+2026-04-23 17:41:54,311 | JARVIS.Main | INFO | Pipeline complete in 11.41s | Intent: web_search | Command #3
+2026-04-23 17:42:05,032 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:42:05,199 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:42:05,600 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:42:11,193 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:42:11,207 | core.audio_capture | INFO | ✓ Recorded 87 chunks (5.8 seconds)
+2026-04-23 17:42:11,207 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:42:11,208 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:42:11,209 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:42:12,337 | core.stt_engine | INFO | ✓ Transcription completed in 1.13s: 'What do you think who can win today's IPL match?'
+2026-04-23 17:42:12,338 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:42:12,338 | core.llm_brain | INFO | Processing command: 'What do you think who can win today's IPL match?'
+2026-04-23 17:42:12,338 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:42:13,105 | core.llm_brain | INFO | Response generated: 'I'm afraid that falls outside my current predictiv...'
+2026-04-23 17:42:13,106 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:42:13,106 | core.tts_engine | INFO | Speaking: "I'm afraid that falls outside my current predictive capabili..."
+2026-04-23 17:42:35,524 | JARVIS.Main | INFO | Pipeline complete in 30.33s | Intent: conversation | Command #4
+2026-04-23 17:42:37,326 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:42:37,485 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:42:37,885 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:42:40,469 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:42:40,481 | core.audio_capture | INFO | ✓ Recorded 40 chunks (2.7 seconds)
+2026-04-23 17:42:40,481 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:42:40,481 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:42:40,483 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:42:41,317 | core.stt_engine | INFO | ✓ Transcription completed in 0.84s: 'Tell me.'
+2026-04-23 17:42:41,318 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:42:41,318 | core.llm_brain | INFO | Processing command: 'Tell me.'
+2026-04-23 17:42:41,318 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:42:41,912 | core.llm_brain | INFO | Response generated: 'I'd be happy to provide you with the team statisti...'
+2026-04-23 17:42:41,912 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:42:41,913 | core.tts_engine | INFO | Speaking: "I'd be happy to provide you with the team statistics, Sir. H..."
+2026-04-23 17:42:56,305 | JARVIS.Main | INFO | Pipeline complete in 18.82s | Intent: conversation | Command #5
+2026-04-23 17:43:00,789 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:43:00,954 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:43:01,354 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:43:08,419 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:43:08,432 | core.audio_capture | INFO | ✓ Recorded 110 chunks (7.3 seconds)
+2026-04-23 17:43:08,432 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:43:08,433 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:43:08,434 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:43:09,595 | core.stt_engine | INFO | ✓ Transcription completed in 1.16s: 'Today's IPL match is between Mumbai Indians and Chennai Super Kings.'
+2026-04-23 17:43:09,597 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:43:09,597 | core.llm_brain | INFO | Processing command: 'Today's IPL match is between Mumbai Indians and Chennai Super Kings.'
+2026-04-23 17:43:09,597 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:43:10,434 | core.llm_brain | INFO | Response generated: 'Both teams have a strong track record, Sir. Mumbai...'
+2026-04-23 17:43:10,435 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:43:10,435 | core.tts_engine | INFO | Speaking: "Both teams have a strong track record, Sir. Mumbai Indians h..."
+2026-04-23 17:43:29,231 | JARVIS.Main | INFO | Pipeline complete in 28.28s | Intent: conversation | Command #6
+2026-04-23 17:43:47,587 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:43:47,751 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:43:48,152 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:43:51,626 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:43:51,638 | core.audio_capture | INFO | ✓ Recorded 54 chunks (3.6 seconds)
+2026-04-23 17:43:51,639 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:43:51,639 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:43:51,639 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:43:52,757 | core.stt_engine | INFO | ✓ Transcription completed in 1.12s: 'Open Notepad for me.'
+2026-04-23 17:43:52,757 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:43:52,758 | core.llm_brain | INFO | Processing command: 'Open Notepad for me.'
+2026-04-23 17:43:52,758 | core.llm_brain | INFO | App launch detected: 'notepad'
+2026-04-23 17:43:52,758 | core.llm_brain | INFO | Intent detected: open_app, params: {'app_name': 'notepad'}
+2026-04-23 17:43:53,109 | core.llm_brain | INFO | Response generated: 'Launching Notepad now, Sir....'
+2026-04-23 17:43:53,109 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-23 17:43:53,109 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'notepad'}
+2026-04-23 17:43:53,110 | core.system_executor | INFO | Attempting to launch: 'notepad'
+2026-04-23 17:43:53,124 | core.system_executor | INFO | ✓ Launched: notepad (notepad.exe)
+2026-04-23 17:43:53,124 | JARVIS.Main | INFO | System execution result: Launching notepad, Sir.
+2026-04-23 17:43:53,125 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:43:53,125 | core.tts_engine | INFO | Speaking: "Launching notepad, Sir."
+2026-04-23 17:43:56,780 | JARVIS.Main | INFO | Pipeline complete in 9.03s | Intent: open_app | Command #7
+2026-04-23 17:44:11,754 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:44:11,923 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:44:12,324 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:44:16,382 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:44:16,394 | core.audio_capture | INFO | ✓ Recorded 63 chunks (4.2 seconds)
+2026-04-23 17:44:16,395 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:44:16,395 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:44:16,396 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:44:17,420 | core.stt_engine | INFO | ✓ Transcription completed in 1.02s: 'What's it time right now?'
+2026-04-23 17:44:17,421 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:44:17,421 | core.llm_brain | INFO | Processing command: 'What's it time right now?'
+2026-04-23 17:44:17,421 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:44:17,981 | core.llm_brain | INFO | Response generated: 'I don't have direct access to the current time, Si...'
+2026-04-23 17:44:17,982 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:44:17,984 | core.tts_engine | INFO | Speaking: "I don't have direct access to the current time, Sir. I recom..."
+2026-04-23 17:44:28,432 | JARVIS.Main | INFO | Pipeline complete in 16.51s | Intent: conversation | Command #8
+2026-04-23 17:44:34,813 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-23 17:44:34,974 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-23 17:44:35,376 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-23 17:44:39,112 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-23 17:44:39,125 | core.audio_capture | INFO | ✓ Recorded 58 chunks (3.9 seconds)
+2026-04-23 17:44:39,125 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-23 17:44:39,125 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-23 17:44:39,126 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-23 17:44:40,045 | core.stt_engine | INFO | ✓ Transcription completed in 0.92s: 'What's stayed today?'
+2026-04-23 17:44:40,046 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-23 17:44:40,046 | core.llm_brain | INFO | Processing command: 'What's stayed today?'
+2026-04-23 17:44:40,046 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-23 17:44:40,536 | core.llm_brain | INFO | Response generated: 'I'm afraid I don't have real-time information on t...'
+2026-04-23 17:44:40,537 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-23 17:44:40,538 | core.tts_engine | INFO | Speaking: "I'm afraid I don't have real-time information on the current..."
+2026-04-23 17:44:52,314 | JARVIS.Main | INFO | Pipeline complete in 17.34s | Intent: conversation | Command #9
+2026-04-23 17:44:54,341 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-23 17:44:54,342 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-23 17:44:59,250 | core.wake_word | INFO | Wake word detection stopped
+2026-04-23 17:44:59,250 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-23 17:44:59,250 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-23 17:44:59,250 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-23 17:44:59,250 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-23 17:44:59,250 | JARVIS.Main | INFO |   Duration: 4.8 minutes
+2026-04-23 17:44:59,250 | JARVIS.Main | INFO |   Wake words detected: 9
+2026-04-23 17:44:59,250 | JARVIS.Main | INFO |   Commands processed: 9
+2026-04-23 17:44:59,250 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-23 17:44:59,250 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-24 14:10:25,265 | JARVIS.Main | INFO | ============================================================
+2026-04-24 14:10:25,265 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-24 14:10:25,265 | JARVIS.Main | INFO | ============================================================
+2026-04-24 14:10:25,265 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-24 14:10:25,342 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-24 14:10:25,342 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-24 14:10:25,668 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-24 14:10:25,668 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-24 14:10:25,668 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-24 14:10:25,671 | core.tts_engine | INFO |   ─────
+2026-04-24 14:10:25,671 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-24 14:10:25,671 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-24 14:10:25,671 | core.tts_engine | INFO |   ─────
+2026-04-24 14:10:25,671 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-24 14:10:25,671 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-24 14:10:25,671 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-24 14:10:25,671 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-24 14:10:25,671 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-24 14:10:25,985 | core.audio_capture | INFO | Available audio input devices:
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-24 14:10:25,985 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-24 14:10:25,985 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-24 14:10:25,985 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-24 14:10:25,991 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-24 14:10:30,353 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-24 14:10:30,353 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-24 14:10:31,594 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-24 14:10:31,594 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-24 14:10:31,594 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-24 14:10:31,594 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-24 14:10:32,191 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-24 14:10:32,564 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-24 14:10:32,564 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-24 14:10:32,564 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-24 14:10:32,564 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-24 14:10:32,564 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-24 14:10:32,564 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-24 14:10:32,564 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-24 14:10:32,569 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-24 14:10:32,569 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-24 14:10:33,307 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-24 14:10:33,307 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-24 14:10:33,307 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-24 14:10:33,307 | JARVIS.Main | INFO | ============================================================
+2026-04-24 14:10:33,307 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-24 14:10:33,307 | JARVIS.Main | INFO | ============================================================
+2026-04-24 14:10:33,307 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-24 14:10:40,909 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-24 14:10:40,909 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-24 14:10:41,079 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-24 14:10:43,122 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 14:10:43,294 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 14:10:43,695 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 14:10:47,675 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 14:10:47,689 | core.audio_capture | INFO | ✓ Recorded 62 chunks (4.1 seconds)
+2026-04-24 14:10:47,689 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 14:10:47,690 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 14:10:47,694 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 14:10:48,943 | core.stt_engine | INFO | ✓ Transcription completed in 1.25s: 'First for today's IPL match'
+2026-04-24 14:10:48,943 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 14:10:48,943 | core.llm_brain | INFO | Processing command: 'First for today's IPL match'
+2026-04-24 14:10:48,944 | core.llm_brain | INFO | Intent detected: conversation, params: {}
+2026-04-24 14:10:49,596 | core.llm_brain | INFO | Response generated: 'The schedule for today's Indian Premier League mat...'
+2026-04-24 14:10:49,596 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 14:10:49,597 | core.tts_engine | INFO | Speaking: "The schedule for today's Indian Premier League match is not ..."
+2026-04-24 14:11:05,342 | JARVIS.Main | INFO | Pipeline complete in 22.05s | Intent: conversation | Command #1
+2026-04-24 14:11:07,652 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 14:11:07,818 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 14:11:08,219 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 14:11:11,499 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 14:11:11,511 | core.audio_capture | INFO | ✓ Recorded 51 chunks (3.4 seconds)
+2026-04-24 14:11:11,512 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 14:11:11,512 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 14:11:11,512 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 14:11:12,154 | core.stt_engine | INFO | ✓ Transcription completed in 0.64s: 'Open Chrome.'
+2026-04-24 14:11:12,155 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 14:11:12,155 | core.llm_brain | INFO | Processing command: 'Open Chrome.'
+2026-04-24 14:11:12,155 | core.llm_brain | INFO | App launch detected: 'chrome'
+2026-04-24 14:11:12,155 | core.llm_brain | INFO | Intent detected: open_app, params: {'app_name': 'chrome'}
+2026-04-24 14:11:12,490 | core.llm_brain | INFO | Response generated: 'Launching Chrome now, Sir....'
+2026-04-24 14:11:12,490 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 14:11:12,490 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'chrome'}
+2026-04-24 14:11:12,490 | core.system_executor | INFO | Attempting to launch: 'chrome'
+2026-04-24 14:11:12,499 | core.system_executor | INFO | ✓ Launched: chrome (C:\Program Files\Google\Chrome\Application\chrome.exe)
+2026-04-24 14:11:12,499 | JARVIS.Main | INFO | System execution result: Launching chrome, Sir.
+2026-04-24 14:11:12,500 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 14:11:12,500 | core.tts_engine | INFO | Speaking: "Launching chrome, Sir."
+2026-04-24 14:11:15,826 | JARVIS.Main | INFO | Pipeline complete in 8.01s | Intent: open_app | Command #2
+2026-04-24 14:11:30,438 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 14:11:30,597 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 14:11:30,998 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 14:11:37,538 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 14:11:37,554 | core.audio_capture | INFO | ✓ Recorded 102 chunks (6.8 seconds)
+2026-04-24 14:11:37,555 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 14:11:37,555 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 14:11:37,556 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 14:11:38,279 | core.stt_engine | INFO | ✓ Transcription completed in 0.72s: 'Open YouTube music and play Jans.'
+2026-04-24 14:11:38,279 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 14:11:38,279 | core.llm_brain | INFO | Processing command: 'Open YouTube music and play Jans.'
+2026-04-24 14:11:38,279 | core.llm_brain | INFO | App launch detected: 'youtube music and play jans'
+2026-04-24 14:11:38,280 | core.llm_brain | INFO | Intent detected: open_app, params: {'app_name': 'youtube music and play jans'}
+2026-04-24 14:11:38,690 | core.llm_brain | INFO | Response generated: 'Opening YouTube Music and playing Jans now, Sir....'
+2026-04-24 14:11:38,690 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 14:11:38,691 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'youtube music and play jans'}
+2026-04-24 14:11:38,691 | core.system_executor | INFO | Attempting to launch: 'youtube music and play jans'
+2026-04-24 14:11:38,691 | core.system_executor | WARNING | No match found for app: 'youtube music and play jans'
+2026-04-24 14:11:38,691 | JARVIS.Main | WARNING | System execution failed for intent: open_app
+2026-04-24 14:11:38,691 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 14:11:38,691 | core.tts_engine | INFO | Speaking: "I'm afraid 'youtube music and play jans' is not in my author..."
+2026-04-24 14:11:47,048 | JARVIS.Main | INFO | Pipeline complete in 16.45s | Intent: open_app | Command #3
+2026-04-24 14:11:49,806 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 14:11:49,968 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 14:11:50,369 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 14:11:59,150 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 14:11:59,161 | core.audio_capture | INFO | ✓ Recorded 137 chunks (9.1 seconds)
+2026-04-24 14:11:59,162 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 14:11:59,162 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 14:11:59,163 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 14:12:00,001 | core.stt_engine | INFO | ✓ Transcription completed in 0.84s: 'Search on Google from the Randar to Randar to'
+2026-04-24 14:12:00,001 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 14:12:00,001 | core.llm_brain | INFO | Processing command: 'Search on Google from the Randar to Randar to'
+2026-04-24 14:12:00,001 | core.llm_brain | INFO | Intent detected: web_search, params: {'query': 'search on  from the randar to randar to'}
+2026-04-24 14:12:00,353 | core.llm_brain | INFO | Response generated: 'I'm afraid that falls outside my current informati...'
+2026-04-24 14:12:00,353 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (web_search)
+2026-04-24 14:12:00,353 | core.system_executor | INFO | Executing intent: web_search with params: {'query': 'search on  from the randar to randar to'}
+2026-04-24 14:12:00,551 | core.system_executor | INFO | ✓ Opened search for: search on  from the randar to randar to
+2026-04-24 14:12:00,552 | JARVIS.Main | INFO | System execution result: Opening a search for 'search on  from the randar to randar to', Sir.
+2026-04-24 14:12:00,552 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 14:12:00,552 | core.tts_engine | INFO | Speaking: "Opening a search for 'search on from the randar to randar to..."
+2026-04-24 14:12:06,110 | JARVIS.Main | INFO | Pipeline complete in 16.14s | Intent: web_search | Command #4
+2026-04-24 14:12:14,135 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-24 14:12:14,136 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-24 14:12:18,881 | core.wake_word | INFO | Wake word detection stopped
+2026-04-24 14:12:18,881 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-24 14:12:18,881 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-24 14:12:18,881 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-24 14:12:18,881 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-24 14:12:18,889 | JARVIS.Main | INFO |   Duration: 1.9 minutes
+2026-04-24 14:12:18,889 | JARVIS.Main | INFO |   Wake words detected: 4
+2026-04-24 14:12:18,889 | JARVIS.Main | INFO |   Commands processed: 4
+2026-04-24 14:12:18,889 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-24 14:12:18,889 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-24 14:36:27,463 | JARVIS.Main | INFO | ============================================================
+2026-04-24 14:36:27,463 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-24 14:36:27,463 | JARVIS.Main | INFO | ============================================================
+2026-04-24 14:36:27,463 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-24 14:36:27,523 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-24 14:36:27,523 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-24 14:36:27,886 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-24 14:36:27,886 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-24 14:36:27,886 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-24 14:36:27,886 | core.tts_engine | INFO |   ─────
+2026-04-24 14:36:27,886 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-24 14:36:27,886 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-24 14:36:27,886 | core.tts_engine | INFO |   ─────
+2026-04-24 14:36:27,886 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-24 14:36:27,896 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-24 14:36:27,896 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-24 14:36:27,896 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-24 14:36:27,896 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-24 14:36:28,115 | core.audio_capture | INFO | Available audio input devices:
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-24 14:36:28,115 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-24 14:36:28,115 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-24 14:36:28,115 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-24 14:36:28,115 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-24 14:36:32,739 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-24 14:36:32,739 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-24 14:36:34,034 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-24 14:36:34,034 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-24 14:36:34,034 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-24 14:36:34,034 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-24 14:36:34,616 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-24 14:36:35,182 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-24 14:36:35,182 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-24 14:36:35,182 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-24 14:36:35,182 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-24 14:36:35,182 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-24 14:36:35,182 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-24 14:36:35,182 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-24 14:36:35,182 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-24 14:36:35,182 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-24 14:36:36,021 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-24 14:36:36,021 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-24 14:36:36,021 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-24 14:36:36,021 | JARVIS.Main | INFO | ============================================================
+2026-04-24 14:36:36,021 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-24 14:36:36,021 | JARVIS.Main | INFO | ============================================================
+2026-04-24 14:36:36,021 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-24 14:36:50,482 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-24 14:36:50,482 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-24 14:36:51,639 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-24 14:36:57,137 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 14:36:57,357 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 14:36:57,758 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 14:37:01,296 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 14:37:01,311 | core.audio_capture | INFO | ✓ Recorded 55 chunks (3.7 seconds)
+2026-04-24 14:37:01,311 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 14:37:01,311 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 14:37:01,327 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 14:37:03,284 | core.stt_engine | INFO | ✓ Transcription completed in 1.97s: 'What is the time right now?'
+2026-04-24 14:37:03,285 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 14:37:03,285 | core.llm_brain | INFO | Processing: 'What is the time right now?'
+2026-04-24 14:37:03,285 | core.llm_brain | INFO | Intent: get_datetime | Params: {}
+2026-04-24 14:37:03,285 | JARVIS.Main | ERROR | Pipeline error: 'LLMBrain' object has no attribute '_call_active_provider'
+2026-04-24 14:37:03,285 | core.tts_engine | INFO | Speaking: "I apologize, Sir. I encountered an error processing that req..."
+2026-04-24 14:37:37,381 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 14:37:37,534 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 14:37:37,935 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 14:37:41,665 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 14:37:41,677 | core.audio_capture | INFO | ✓ Recorded 58 chunks (3.9 seconds)
+2026-04-24 14:37:41,678 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 14:37:41,678 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 14:37:41,679 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 14:37:42,334 | core.stt_engine | INFO | ✓ Transcription completed in 0.66s: 'What's the date today?'
+2026-04-24 14:37:42,334 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 14:37:42,334 | core.llm_brain | INFO | Processing: 'What's the date today?'
+2026-04-24 14:37:42,335 | core.llm_brain | INFO | Intent: get_datetime | Params: {}
+2026-04-24 14:37:42,335 | JARVIS.Main | ERROR | Pipeline error: 'LLMBrain' object has no attribute '_call_active_provider'
+2026-04-24 14:37:42,335 | core.tts_engine | INFO | Speaking: "I apologize, Sir. I encountered an error processing that req..."
+2026-04-24 14:37:55,431 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 14:37:55,587 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 14:37:55,988 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 14:37:59,011 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 14:37:59,023 | core.audio_capture | INFO | ✓ Recorded 47 chunks (3.1 seconds)
+2026-04-24 14:37:59,023 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 14:37:59,023 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 14:37:59,024 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 14:37:59,747 | core.stt_engine | INFO | ✓ Transcription completed in 0.72s: 'Open a notebook.'
+2026-04-24 14:37:59,747 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 14:37:59,747 | core.llm_brain | INFO | Processing: 'Open a notebook.'
+2026-04-24 14:37:59,747 | core.llm_brain | INFO | Synonym mapped to: 'notepad'
+2026-04-24 14:37:59,747 | core.llm_brain | INFO | App launch detected: 'notepad'
+2026-04-24 14:37:59,747 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': 'notepad'}
+2026-04-24 14:37:59,748 | JARVIS.Main | ERROR | Pipeline error: 'LLMBrain' object has no attribute '_call_active_provider'
+2026-04-24 14:37:59,748 | core.tts_engine | INFO | Speaking: "I apologize, Sir. I encountered an error processing that req..."
+2026-04-24 14:38:08,646 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 14:38:08,806 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 14:38:09,207 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 14:38:12,748 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 14:38:12,759 | core.audio_capture | INFO | ✓ Recorded 55 chunks (3.7 seconds)
+2026-04-24 14:38:12,760 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 14:38:12,760 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 14:38:12,761 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 14:38:13,367 | core.stt_engine | INFO | ✓ Transcription completed in 0.61s: 'Open Chrome.'
+2026-04-24 14:38:13,367 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 14:38:13,367 | core.llm_brain | INFO | Processing: 'Open Chrome.'
+2026-04-24 14:38:13,367 | core.llm_brain | INFO | App launch detected: 'chrome'
+2026-04-24 14:38:13,368 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': 'chrome'}
+2026-04-24 14:38:13,368 | JARVIS.Main | ERROR | Pipeline error: 'LLMBrain' object has no attribute '_call_active_provider'
+2026-04-24 14:38:13,368 | core.tts_engine | INFO | Speaking: "I apologize, Sir. I encountered an error processing that req..."
+2026-04-24 14:38:21,170 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-24 14:38:21,170 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-24 14:38:25,891 | core.wake_word | INFO | Wake word detection stopped
+2026-04-24 14:38:25,891 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-24 14:38:25,891 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-24 14:38:25,891 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-24 14:38:25,891 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-24 14:38:25,891 | JARVIS.Main | INFO |   Duration: 2.0 minutes
+2026-04-24 14:38:25,891 | JARVIS.Main | INFO |   Wake words detected: 4
+2026-04-24 14:38:25,891 | JARVIS.Main | INFO |   Commands processed: 0
+2026-04-24 14:38:25,891 | JARVIS.Main | INFO |   Errors encountered: 4
+2026-04-24 14:38:25,891 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-24 16:25:28,829 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:25:28,829 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-24 16:25:28,829 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:25:28,829 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-24 16:25:28,906 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-24 16:25:28,906 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-24 16:25:29,170 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-24 16:25:29,170 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-24 16:25:29,170 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-24 16:25:29,170 | core.tts_engine | INFO |   ─────
+2026-04-24 16:25:29,170 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-24 16:25:29,170 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-24 16:25:29,170 | core.tts_engine | INFO |   ─────
+2026-04-24 16:25:29,170 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-24 16:25:29,179 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-24 16:25:29,179 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-24 16:25:29,179 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-24 16:25:29,179 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-24 16:25:29,402 | core.audio_capture | INFO | Available audio input devices:
+2026-04-24 16:25:29,402 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-24 16:25:29,405 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-24 16:25:29,405 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-24 16:25:29,405 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-24 16:25:29,405 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-24 16:25:32,189 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-24 16:25:32,189 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-24 16:25:33,513 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-24 16:25:33,513 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-24 16:25:33,513 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-24 16:25:33,513 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-24 16:25:34,106 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-24 16:25:34,428 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-24 16:25:34,428 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-24 16:25:34,428 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-24 16:25:34,428 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-24 16:25:34,428 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-24 16:25:34,428 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'code', 'spotify', 'discord', 'terminal', 'cmd', 'python']
+2026-04-24 16:25:34,428 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-24 16:25:34,428 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-24 16:25:34,428 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-24 16:25:35,367 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-24 16:25:35,367 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-24 16:25:35,367 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-24 16:25:35,367 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:25:35,369 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-24 16:25:35,369 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:25:35,369 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-24 16:25:43,239 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-24 16:25:43,239 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-24 16:25:43,406 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-24 16:25:45,864 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:25:46,038 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:25:46,439 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:25:49,398 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:25:49,409 | core.audio_capture | INFO | ✓ Recorded 46 chunks (3.1 seconds)
+2026-04-24 16:25:49,410 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:25:49,410 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:25:49,416 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:25:50,439 | core.stt_engine | INFO | ✓ Transcription completed in 1.03s: 'What is dead today?'
+2026-04-24 16:25:50,440 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:25:50,440 | core.llm_brain | INFO | Processing: 'What is dead today?'
+2026-04-24 16:25:50,440 | core.llm_brain | INFO | Secondary check: upgrading intent conversation → get_datetime
+2026-04-24 16:25:50,440 | core.llm_brain | INFO | Intent: get_datetime | Params: {}
+2026-04-24 16:25:50,747 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (get_datetime)
+2026-04-24 16:25:50,748 | core.system_executor | INFO | Executing intent: get_datetime with params: {}
+2026-04-24 16:25:50,748 | JARVIS.Main | INFO | System execution result: It is Friday, the 24th of April, 2026, at 04:25 PM, Sir
+2026-04-24 16:25:50,748 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:25:50,748 | core.tts_engine | INFO | Speaking: "It is Friday, the 24th of April, 2026, at 04:25 PM, Sir"
+2026-04-24 16:25:58,403 | JARVIS.Main | INFO | Pipeline complete in 12.36s | Intent: get_datetime | Command #1
+2026-04-24 16:26:00,451 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:26:00,603 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:26:01,004 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:26:06,654 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:26:06,666 | core.audio_capture | INFO | ✓ Recorded 88 chunks (5.9 seconds)
+2026-04-24 16:26:06,666 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:26:06,667 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:26:06,667 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:26:07,405 | core.stt_engine | INFO | ✓ Transcription completed in 0.74s: 'Open Chrome and search for today's IPL match.'
+2026-04-24 16:26:07,406 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:26:07,406 | core.llm_brain | INFO | Processing: 'Open Chrome and search for today's IPL match.'
+2026-04-24 16:26:07,406 | core.llm_brain | INFO | App launch detected: 'chrome and search for today's ipl match'
+2026-04-24 16:26:07,406 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': "chrome and search for today's ipl match"}
+2026-04-24 16:26:07,775 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 16:26:07,775 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': "chrome and search for today's ipl match"}
+2026-04-24 16:26:07,775 | core.system_executor | INFO | Attempting to launch: 'chrome and search for today's ipl match'
+2026-04-24 16:26:07,788 | core.system_executor | INFO | ✓ Launched: chrome (C:\Program Files\Google\Chrome\Application\chrome.exe)
+2026-04-24 16:26:07,788 | JARVIS.Main | INFO | System execution result: Launching chrome, Sir.
+2026-04-24 16:26:07,788 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:26:07,788 | core.tts_engine | INFO | Speaking: "Launching chrome, Sir."
+2026-04-24 16:26:11,004 | JARVIS.Main | INFO | Pipeline complete in 10.40s | Intent: open_app | Command #2
+2026-04-24 16:26:28,627 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:26:28,787 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:26:29,188 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:26:33,049 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:26:33,061 | core.audio_capture | INFO | ✓ Recorded 60 chunks (4.0 seconds)
+2026-04-24 16:26:33,062 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:26:33,062 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:26:33,063 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:26:33,740 | core.stt_engine | INFO | ✓ Transcription completed in 0.68s: 'Oh, fun YouTube music.'
+2026-04-24 16:26:33,741 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:26:33,741 | core.llm_brain | INFO | Processing: 'Oh, fun YouTube music.'
+2026-04-24 16:26:33,741 | core.llm_brain | INFO | Intent: conversation | Params: {}
+2026-04-24 16:26:34,426 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:26:34,426 | core.tts_engine | INFO | Speaking: "Playing music on YouTube, Sir."
+2026-04-24 16:26:38,031 | JARVIS.Main | INFO | Pipeline complete in 9.24s | Intent: conversation | Command #3
+2026-04-24 16:26:58,577 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:26:58,735 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:26:59,136 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:27:03,566 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:27:03,578 | core.audio_capture | INFO | ✓ Recorded 69 chunks (4.6 seconds)
+2026-04-24 16:27:03,578 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:27:03,578 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:27:03,579 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:27:04,261 | core.stt_engine | INFO | ✓ Transcription completed in 0.68s: 'Open YouTube Music.'
+2026-04-24 16:27:04,261 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:27:04,261 | core.llm_brain | INFO | Processing: 'Open YouTube Music.'
+2026-04-24 16:27:04,261 | core.llm_brain | INFO | App launch detected: 'youtube music'
+2026-04-24 16:27:04,262 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': 'youtube music'}
+2026-04-24 16:27:04,597 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 16:27:04,597 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'youtube music'}
+2026-04-24 16:27:04,598 | core.system_executor | INFO | Attempting to launch: 'youtube music'
+2026-04-24 16:27:04,598 | core.system_executor | WARNING | No match found for app: 'youtube music'
+2026-04-24 16:27:04,598 | JARVIS.Main | WARNING | System execution failed for intent: open_app
+2026-04-24 16:27:04,598 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:27:04,599 | core.tts_engine | INFO | Speaking: "I'm afraid 'youtube music' is not in my authorized applicati..."
+2026-04-24 16:27:12,355 | JARVIS.Main | INFO | Pipeline complete in 13.62s | Intent: open_app | Command #4
+2026-04-24 16:27:18,732 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:27:18,895 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:27:19,296 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:27:22,578 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:27:22,589 | core.audio_capture | INFO | ✓ Recorded 51 chunks (3.4 seconds)
+2026-04-24 16:27:22,590 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:27:22,590 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:27:22,591 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:27:23,253 | core.stt_engine | INFO | ✓ Transcription completed in 0.66s: 'What is time now?'
+2026-04-24 16:27:23,253 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:27:23,253 | core.llm_brain | INFO | Processing: 'What is time now?'
+2026-04-24 16:27:23,253 | core.llm_brain | INFO | Intent: get_datetime | Params: {}
+2026-04-24 16:27:23,618 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (get_datetime)
+2026-04-24 16:27:23,619 | core.system_executor | INFO | Executing intent: get_datetime with params: {}
+2026-04-24 16:27:23,619 | JARVIS.Main | INFO | System execution result: It is Friday, the 24th of April, 2026, at 04:27 PM, Sir
+2026-04-24 16:27:23,619 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:27:23,620 | core.tts_engine | INFO | Speaking: "It is Friday, the 24th of April, 2026, at 04:27 PM, Sir"
+2026-04-24 16:27:31,269 | JARVIS.Main | INFO | Pipeline complete in 12.37s | Intent: get_datetime | Command #5
+2026-04-24 16:38:06,208 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-24 16:38:06,208 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-24 16:38:10,917 | core.wake_word | INFO | Wake word detection stopped
+2026-04-24 16:38:10,917 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-24 16:38:10,917 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-24 16:38:10,918 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-24 16:38:10,918 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-24 16:38:10,918 | JARVIS.Main | INFO |   Duration: 12.7 minutes
+2026-04-24 16:38:10,918 | JARVIS.Main | INFO |   Wake words detected: 5
+2026-04-24 16:38:10,918 | JARVIS.Main | INFO |   Commands processed: 5
+2026-04-24 16:38:10,918 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-24 16:38:10,919 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-24 16:38:32,634 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:38:32,634 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-24 16:38:32,644 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:38:32,644 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-24 16:38:32,696 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-24 16:38:32,696 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-24 16:38:32,839 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-24 16:38:32,839 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-24 16:38:32,839 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-24 16:38:32,839 | core.tts_engine | INFO |   ─────
+2026-04-24 16:38:32,839 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-24 16:38:32,839 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-24 16:38:32,839 | core.tts_engine | INFO |   ─────
+2026-04-24 16:38:32,839 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-24 16:38:32,839 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-24 16:38:32,839 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-24 16:38:32,839 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-24 16:38:32,850 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-24 16:38:33,063 | core.audio_capture | INFO | Available audio input devices:
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-24 16:38:33,063 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-24 16:38:33,063 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-24 16:38:33,063 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-24 16:38:33,063 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-24 16:38:35,165 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-24 16:38:35,165 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-24 16:38:36,183 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-24 16:38:36,183 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-24 16:38:36,183 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-24 16:38:36,183 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-24 16:38:36,723 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-24 16:38:37,165 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-24 16:38:37,165 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-24 16:38:37,165 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-24 16:38:37,165 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-24 16:38:37,165 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-24 16:38:37,175 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'terminal', 'cmd', 'youtube', 'youtube music', 'spotify web', 'gmail', 'google', 'github', 'netflix', 'maps', 'google maps', 'whatsapp', 'instagram', 'twitter', 'reddit', 'code', 'vs code', 'spotify']
+2026-04-24 16:38:37,175 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-24 16:38:37,175 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-24 16:38:37,175 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-24 16:38:37,719 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-24 16:38:37,719 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-24 16:38:37,719 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-24 16:38:37,719 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:38:37,719 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-24 16:38:37,719 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:38:37,719 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-24 16:38:45,193 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-24 16:38:45,193 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-24 16:38:45,302 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-24 16:38:47,440 | core.wake_word | INFO | 🚨 Wake word detected: 'jarvis'
+2026-04-24 16:38:47,601 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:38:48,002 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:38:51,473 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:38:51,489 | core.audio_capture | INFO | ✓ Recorded 54 chunks (3.6 seconds)
+2026-04-24 16:38:51,490 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:38:51,490 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:38:51,491 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:38:52,458 | core.stt_engine | INFO | ✓ Transcription completed in 0.97s: 'What is time now?'
+2026-04-24 16:38:52,459 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:38:52,459 | core.llm_brain | INFO | Processing: 'What is time now?'
+2026-04-24 16:38:52,459 | core.llm_brain | INFO | Intent: get_datetime | Params: {}
+2026-04-24 16:38:53,211 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (get_datetime)
+2026-04-24 16:38:53,212 | core.system_executor | INFO | Executing intent: get_datetime with params: {}
+2026-04-24 16:38:53,212 | JARVIS.Main | INFO | System execution result: It is Friday, the 24th of April, 2026, at 04:38 PM, Sir
+2026-04-24 16:38:53,212 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:38:53,213 | core.tts_engine | INFO | Speaking: "It is Friday, the 24th of April, 2026, at 04:38 PM, Sir"
+2026-04-24 16:39:00,772 | JARVIS.Main | INFO | Pipeline complete in 13.17s | Intent: get_datetime | Command #1
+2026-04-24 16:39:24,391 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:39:24,546 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:39:24,946 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:39:29,126 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:39:29,137 | core.audio_capture | INFO | ✓ Recorded 65 chunks (4.3 seconds)
+2026-04-24 16:39:29,138 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:39:29,138 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:39:29,138 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:39:29,761 | core.stt_engine | INFO | ✓ Transcription completed in 0.62s: 'Open YouTube Music.'
+2026-04-24 16:39:29,761 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:39:29,761 | core.llm_brain | INFO | Processing: 'Open YouTube Music.'
+2026-04-24 16:39:29,761 | core.llm_brain | INFO | App launch detected: 'youtube music'
+2026-04-24 16:39:29,761 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': 'youtube music'}
+2026-04-24 16:39:30,112 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 16:39:30,112 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'youtube music'}
+2026-04-24 16:39:30,113 | core.system_executor | INFO | Attempting to launch: 'youtube music'
+2026-04-24 16:39:30,312 | core.system_executor | INFO | ✓ Opened URL: https://music.youtube.com
+2026-04-24 16:39:30,312 | JARVIS.Main | INFO | System execution result: Opening youtube music, Sir.
+2026-04-24 16:39:30,312 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:39:30,312 | core.tts_engine | INFO | Speaking: "Opening youtube music, Sir."
+2026-04-24 16:39:34,242 | JARVIS.Main | INFO | Pipeline complete in 9.70s | Intent: open_app | Command #2
+2026-04-24 16:39:43,022 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:39:43,190 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:39:43,591 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:39:49,620 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:39:49,631 | core.audio_capture | INFO | ✓ Recorded 94 chunks (6.3 seconds)
+2026-04-24 16:39:49,631 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:39:49,631 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:39:49,632 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:39:50,318 | core.stt_engine | INFO | ✓ Transcription completed in 0.69s: 'Open YouTube music and play with life.'
+2026-04-24 16:39:50,318 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:39:50,318 | core.llm_brain | INFO | Processing: 'Open YouTube music and play with life.'
+2026-04-24 16:39:50,318 | core.llm_brain | INFO | App launch detected: 'youtube music and play with life'
+2026-04-24 16:39:50,318 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': 'youtube music and play with life'}
+2026-04-24 16:39:50,730 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 16:39:50,730 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'youtube music and play with life'}
+2026-04-24 16:39:50,730 | core.system_executor | INFO | Attempting to launch: 'youtube music and play with life'
+2026-04-24 16:39:50,756 | core.system_executor | INFO | ✓ Opened URL: https://www.youtube.com
+2026-04-24 16:39:50,756 | JARVIS.Main | INFO | System execution result: Opening youtube, Sir.
+2026-04-24 16:39:50,757 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:39:50,757 | core.tts_engine | INFO | Speaking: "Opening youtube, Sir."
+2026-04-24 16:39:54,225 | JARVIS.Main | INFO | Pipeline complete in 11.04s | Intent: open_app | Command #3
+2026-04-24 16:41:39,934 | core.wake_word | INFO | 🚨 Wake word detected: 'jarvis'
+2026-04-24 16:41:40,086 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:41:40,487 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:41:46,268 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:41:46,283 | core.audio_capture | INFO | ✓ Recorded 90 chunks (6.0 seconds)
+2026-04-24 16:41:46,283 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:41:46,284 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:41:46,284 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:41:46,966 | core.stt_engine | INFO | ✓ Transcription completed in 0.68s: 'Open YouTube Music and Play Perfect.'
+2026-04-24 16:41:46,967 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:41:46,967 | core.llm_brain | INFO | Processing: 'Open YouTube Music and Play Perfect.'
+2026-04-24 16:41:46,967 | core.llm_brain | INFO | App launch detected: 'youtube music and play perfect'
+2026-04-24 16:41:46,967 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': 'youtube music and play perfect'}
+2026-04-24 16:41:48,620 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 16:41:48,620 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'youtube music and play perfect'}
+2026-04-24 16:41:48,621 | core.system_executor | INFO | Attempting to launch: 'youtube music and play perfect'
+2026-04-24 16:41:48,648 | core.system_executor | INFO | ✓ Opened URL: https://www.youtube.com
+2026-04-24 16:41:48,648 | JARVIS.Main | INFO | System execution result: Opening youtube, Sir.
+2026-04-24 16:41:48,648 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:41:48,649 | core.tts_engine | INFO | Speaking: "Opening youtube, Sir."
+2026-04-24 16:41:52,076 | JARVIS.Main | INFO | Pipeline complete in 11.99s | Intent: open_app | Command #4
+2026-04-24 16:42:30,848 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:42:31,017 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:42:31,418 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:42:36,430 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:42:36,441 | core.audio_capture | INFO | ✓ Recorded 78 chunks (5.2 seconds)
+2026-04-24 16:42:36,442 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:42:36,442 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:42:36,442 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:42:37,139 | core.stt_engine | INFO | ✓ Transcription completed in 0.70s: 'search for today's IPL match'
+2026-04-24 16:42:37,139 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:42:37,139 | core.llm_brain | INFO | Processing: 'search for today's IPL match'
+2026-04-24 16:42:37,140 | core.llm_brain | INFO | Web search detected: 'today's ipl match'
+2026-04-24 16:42:37,140 | core.llm_brain | INFO | Intent: web_search | Params: {'query': "today's ipl match"}
+2026-04-24 16:42:37,559 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (web_search)
+2026-04-24 16:42:37,560 | core.system_executor | INFO | Executing intent: web_search with params: {'query': "today's ipl match"}
+2026-04-24 16:42:37,588 | core.system_executor | INFO | ✓ Opened search for: today's ipl match
+2026-04-24 16:42:37,588 | JARVIS.Main | INFO | System execution result: Opening a search for 'today's ipl match', Sir.
+2026-04-24 16:42:37,588 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:42:37,588 | core.tts_engine | INFO | Speaking: "Opening a search for 'today's ipl match', Sir."
+2026-04-24 16:42:42,417 | JARVIS.Main | INFO | Pipeline complete in 11.40s | Intent: web_search | Command #5
+2026-04-24 16:42:59,811 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:42:59,975 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:43:00,375 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:43:03,845 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:43:03,863 | core.audio_capture | INFO | ✓ Recorded 54 chunks (3.6 seconds)
+2026-04-24 16:43:03,863 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:43:03,863 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:43:03,864 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:43:04,639 | core.stt_engine | INFO | ✓ Transcription completed in 0.78s: 'Open a notebook.'
+2026-04-24 16:43:04,639 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:43:04,639 | core.llm_brain | INFO | Processing: 'Open a notebook.'
+2026-04-24 16:43:04,640 | core.llm_brain | INFO | Synonym mapped: 'notebook' → 'notepad'
+2026-04-24 16:43:04,640 | core.llm_brain | INFO | App launch detected: 'notepad'
+2026-04-24 16:43:04,640 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': 'notepad'}
+2026-04-24 16:43:05,153 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 16:43:05,153 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'notepad'}
+2026-04-24 16:43:05,153 | core.system_executor | INFO | Attempting to launch: 'notepad'
+2026-04-24 16:43:05,167 | core.system_executor | INFO | ✓ Launched: notepad (notepad.exe)
+2026-04-24 16:43:05,168 | JARVIS.Main | INFO | System execution result: Launching notepad, Sir.
+2026-04-24 16:43:05,168 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:43:05,168 | core.tts_engine | INFO | Speaking: "Launching notepad, Sir."
+2026-04-24 16:43:08,425 | JARVIS.Main | INFO | Pipeline complete in 8.45s | Intent: open_app | Command #6
+2026-04-24 16:43:16,216 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:43:16,373 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:43:16,774 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:43:21,655 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:43:21,670 | core.audio_capture | INFO | ✓ Recorded 76 chunks (5.1 seconds)
+2026-04-24 16:43:21,670 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:43:21,670 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:43:21,671 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:43:22,297 | core.stt_engine | INFO | ✓ Transcription completed in 0.63s: 'Open my email.'
+2026-04-24 16:43:22,297 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:43:22,297 | core.llm_brain | INFO | Processing: 'Open my email.'
+2026-04-24 16:43:22,297 | core.llm_brain | INFO | Synonym mapped: 'email' → 'gmail'
+2026-04-24 16:43:22,298 | core.llm_brain | INFO | App launch detected: 'gmail'
+2026-04-24 16:43:22,298 | core.llm_brain | INFO | Intent: open_app | Params: {'app_name': 'gmail'}
+2026-04-24 16:43:22,588 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_app)
+2026-04-24 16:43:22,589 | core.system_executor | INFO | Executing intent: open_app with params: {'app_name': 'gmail'}
+2026-04-24 16:43:22,589 | core.system_executor | INFO | Attempting to launch: 'gmail'
+2026-04-24 16:43:22,614 | core.system_executor | INFO | ✓ Opened URL: https://mail.google.com
+2026-04-24 16:43:22,615 | JARVIS.Main | INFO | System execution result: Opening gmail, Sir.
+2026-04-24 16:43:22,615 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:43:22,615 | core.tts_engine | INFO | Speaking: "Opening gmail, Sir."
+2026-04-24 16:43:25,897 | JARVIS.Main | INFO | Pipeline complete in 9.52s | Intent: open_app | Command #7
+2026-04-24 16:43:35,160 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:43:35,322 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:43:35,723 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:43:40,922 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:43:40,938 | core.audio_capture | INFO | ✓ Recorded 81 chunks (5.4 seconds)
+2026-04-24 16:43:40,938 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:43:40,938 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:43:40,939 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:43:41,607 | core.stt_engine | INFO | ✓ Transcription completed in 0.67s: 'Search for python tutorials'
+2026-04-24 16:43:41,607 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:43:41,607 | core.llm_brain | INFO | Processing: 'Search for python tutorials'
+2026-04-24 16:43:41,607 | core.llm_brain | INFO | Web search detected: 'python tutorials'
+2026-04-24 16:43:41,607 | core.llm_brain | INFO | Intent: web_search | Params: {'query': 'python tutorials'}
+2026-04-24 16:43:42,504 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (web_search)
+2026-04-24 16:43:42,505 | core.system_executor | INFO | Executing intent: web_search with params: {'query': 'python tutorials'}
+2026-04-24 16:43:42,530 | core.system_executor | INFO | ✓ Opened search for: python tutorials
+2026-04-24 16:43:42,530 | JARVIS.Main | INFO | System execution result: Opening a search for 'python tutorials', Sir.
+2026-04-24 16:43:42,530 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:43:42,531 | core.tts_engine | INFO | Speaking: "Opening a search for 'python tutorials', Sir."
+2026-04-24 16:43:47,018 | JARVIS.Main | INFO | Pipeline complete in 11.70s | Intent: web_search | Command #8
+2026-04-24 16:48:51,110 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-24 16:48:51,111 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-24 16:48:55,861 | core.wake_word | INFO | Wake word detection stopped
+2026-04-24 16:48:55,861 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-24 16:48:55,861 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-24 16:48:55,861 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-24 16:48:55,867 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-24 16:48:55,867 | JARVIS.Main | INFO |   Duration: 10.4 minutes
+2026-04-24 16:48:55,867 | JARVIS.Main | INFO |   Wake words detected: 8
+2026-04-24 16:48:55,867 | JARVIS.Main | INFO |   Commands processed: 8
+2026-04-24 16:48:55,867 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-24 16:48:55,867 | JARVIS.Main | INFO | JARVIS shutdown complete
+2026-04-24 16:48:58,690 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:48:58,690 | JARVIS.Main | INFO | J.A.R.V.I.S. STARTUP SEQUENCE INITIATED
+2026-04-24 16:48:58,690 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:48:58,690 | JARVIS.Main | INFO | [1/6] Initializing TTS Engine...
+2026-04-24 16:48:58,733 | comtypes.client._code_cache | INFO | Imported existing <module 'comtypes.gen' from 'D:\\Projects\\Jarvis\\JARVIS\\jarvis_env\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-24 16:48:58,733 | comtypes.client._code_cache | INFO | Using writeable comtypes cache directory: 'D:\Projects\Jarvis\JARVIS\jarvis_env\Lib\site-packages\comtypes\gen'
+2026-04-24 16:48:58,882 | core.tts_engine | INFO | Found 2 voices on this system:
+2026-04-24 16:48:58,882 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_DAVID_11.0
+2026-04-24 16:48:58,882 | core.tts_engine | INFO |   Name: Microsoft David Desktop - English (United States)
+2026-04-24 16:48:58,882 | core.tts_engine | INFO |   ─────
+2026-04-24 16:48:58,882 | core.tts_engine | INFO |   ID:   HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-US_ZIRA_11.0
+2026-04-24 16:48:58,882 | core.tts_engine | INFO |   Name: Microsoft Zira Desktop - English (United States)
+2026-04-24 16:48:58,882 | core.tts_engine | INFO |   ─────
+2026-04-24 16:48:58,882 | core.tts_engine | INFO | ✓ Selected voice: Microsoft Zira Desktop - English (United States)
+2026-04-24 16:48:58,888 | core.tts_engine | INFO | ✓ Voice selection complete
+2026-04-24 16:48:58,888 | core.tts_engine | INFO | TTSEngine initialized — engine: pyttsx3
+2026-04-24 16:48:58,888 | JARVIS.Main | INFO | ✓ TTS Engine ready
+2026-04-24 16:48:58,888 | JARVIS.Main | INFO | [2/6] Initializing Audio Capture...
+2026-04-24 16:48:58,996 | core.audio_capture | INFO | Available audio input devices:
+2026-04-24 16:48:58,996 | core.audio_capture | INFO |   Device 0: Microsoft Sound Mapper - Input
+2026-04-24 16:48:58,996 | core.audio_capture | INFO |   Device 1: Microphone Array (Realtek(R) Au
+2026-04-24 16:48:58,996 | core.audio_capture | INFO |   Device 4: Primary Sound Capture Driver
+2026-04-24 16:48:58,996 | core.audio_capture | INFO |   Device 5: Microphone Array (Realtek(R) Audio)
+2026-04-24 16:48:58,996 | core.audio_capture | INFO |   Device 9: Microphone Array (Realtek(R) Audio)
+2026-04-24 16:48:58,996 | core.audio_capture | INFO |   Device 10: Stereo Mix (Realtek HD Audio Stereo input)
+2026-04-24 16:48:58,996 | core.audio_capture | INFO |   Device 13: PC Speaker (Realtek HD Audio output with SST)
+2026-04-24 16:48:58,996 | core.audio_capture | INFO |   Device 14: Microphone Array (Realtek HD Audio Mic Array input)
+2026-04-24 16:48:58,998 | core.audio_capture | INFO |   Device 15: Microphone (Realtek HD Audio Mic input)
+2026-04-24 16:48:58,998 | core.audio_capture | INFO |   Device 17: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(MOMENTUM M2 IEBT))
+2026-04-24 16:48:58,998 | core.audio_capture | INFO |   Device 20: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Nord Buds))
+2026-04-24 16:48:58,998 | core.audio_capture | INFO |   Device 24: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Bullets Wireless Z2))
+2026-04-24 16:48:58,998 | core.audio_capture | INFO |   Device 28: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 16:48:58,998 | core.audio_capture | INFO |   Device 31: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(realme Buds Air 3 Neo))
+2026-04-24 16:48:58,998 | core.audio_capture | INFO |   Device 34: Headset (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(OnePlus Buds))
+2026-04-24 16:48:58,998 | core.audio_capture | INFO |   Device 36: Headset Microphone (@System32\drivers\bthhfenum.sys,#2;%1 Hands-Free%0
+;(Mi Bluetooth Speaker ))
+2026-04-24 16:48:58,998 | core.audio_capture | INFO | AudioCapture module initialized successfully
+2026-04-24 16:48:58,998 | JARVIS.Main | INFO | ✓ Audio Capture ready
+2026-04-24 16:48:58,998 | JARVIS.Main | INFO | [3/6] Initializing STT Engine (may download model)...
+2026-04-24 16:49:01,152 | core.stt_engine | INFO | Loading Whisper 'base' model...
+2026-04-24 16:49:01,152 | core.stt_engine | INFO | (First run downloads the model — one-time, ~74MB for 'base')
+2026-04-24 16:49:02,211 | core.stt_engine | INFO | ✓ Whisper 'base' model loaded and ready
+2026-04-24 16:49:02,211 | core.stt_engine | INFO | STTEngine initialized — engine: whisper
+2026-04-24 16:49:02,211 | JARVIS.Main | INFO | ✓ STT Engine ready
+2026-04-24 16:49:02,211 | JARVIS.Main | INFO | [4/6] Initializing LLM Brain (connecting to API)...
+2026-04-24 16:49:02,740 | core.llm_brain | INFO | Testing Groq API connection...
+2026-04-24 16:49:03,270 | core.llm_brain | INFO | ✓ Groq API connected successfully
+2026-04-24 16:49:03,270 | core.llm_brain | INFO | LLMBrain initialized with provider: groq
+2026-04-24 16:49:03,270 | JARVIS.Main | INFO | ✓ LLM Brain connected
+2026-04-24 16:49:03,270 | JARVIS.Main | INFO | [5/6] Initializing System Executor...
+2026-04-24 16:49:03,270 | core.system_executor | INFO | SystemExecutor initialized
+2026-04-24 16:49:03,270 | core.system_executor | INFO | Allowed applications: ['chrome', 'notepad', 'calculator', 'explorer', 'terminal', 'cmd', 'youtube', 'youtube music', 'spotify web', 'gmail', 'google', 'github', 'netflix', 'maps', 'google maps', 'whatsapp', 'instagram', 'twitter', 'reddit', 'code', 'vs code', 'spotify']
+2026-04-24 16:49:03,270 | JARVIS.Main | INFO | ✓ System Executor ready
+2026-04-24 16:49:03,270 | JARVIS.Main | INFO | [6/6] Initializing Wake Word Detector...
+2026-04-24 16:49:03,270 | core.wake_word | INFO | Loading Vosk model... (first time may take a moment)
+2026-04-24 16:49:03,857 | core.wake_word | INFO | ✓ Vosk model loaded successfully
+2026-04-24 16:49:03,857 | core.wake_word | INFO | WakeWordDetector initialized. Listening for: ['jarvis', 'hey jarvis', 'okay jarvis']
+2026-04-24 16:49:03,857 | JARVIS.Main | INFO | ✓ Wake Word Detector ready
+2026-04-24 16:49:03,857 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:49:03,857 | JARVIS.Main | INFO | ALL MODULES INITIALIZED SUCCESSFULLY
+2026-04-24 16:49:03,857 | JARVIS.Main | INFO | ============================================================
+2026-04-24 16:49:03,857 | core.tts_engine | INFO | Speaking: "J.A.R.V.I.S. systems online, Sir. All modules are operationa..."
+2026-04-24 16:49:11,314 | core.wake_word | INFO | 🎧 Wake word detection started. Say 'Jarvis' to activate.
+2026-04-24 16:49:11,314 | JARVIS.Main | INFO | JARVIS is fully operational
+2026-04-24 16:49:11,422 | core.wake_word | INFO | Starting Vosk-based wake word detection
+2026-04-24 16:49:36,354 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:49:36,525 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:49:36,925 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:49:44,106 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:49:44,120 | core.audio_capture | INFO | ✓ Recorded 112 chunks (7.5 seconds)
+2026-04-24 16:49:44,120 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:49:44,121 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:49:44,121 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:49:45,287 | core.stt_engine | INFO | ✓ Transcription completed in 1.17s: 'Open YouTube Music and Play Perfect by Ed Shareen.'
+2026-04-24 16:49:45,287 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:49:45,288 | core.llm_brain | INFO | Processing: 'Open YouTube Music and Play Perfect by Ed Shareen.'
+2026-04-24 16:49:45,288 | core.llm_brain | INFO | Music play command — song: 'perfect by ed shareen'
+2026-04-24 16:49:45,288 | core.llm_brain | INFO | Intent: open_url | Params: {'url': 'https://music.youtube.com/search?q=perfect%20by%20ed%20shareen', 'app_name': 'YouTube Music search for perfect by ed shareen'}
+2026-04-24 16:49:45,861 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_url)
+2026-04-24 16:49:45,862 | core.system_executor | INFO | Executing intent: open_url with params: {'url': 'https://music.youtube.com/search?q=perfect%20by%20ed%20shareen', 'app_name': 'YouTube Music search for perfect by ed shareen'}
+2026-04-24 16:49:45,993 | core.system_executor | INFO | ✓ Opened URL: https://music.youtube.com/search?q=perfect%20by%20ed%20shareen
+2026-04-24 16:49:45,993 | JARVIS.Main | INFO | System execution result: Opening YouTube Music search for perfect by ed shareen, Sir.
+2026-04-24 16:49:45,993 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:49:45,993 | core.tts_engine | INFO | Speaking: "Opening YouTube Music search for perfect by ed shareen, Sir."
+2026-04-24 16:49:51,683 | JARVIS.Main | INFO | Pipeline complete in 15.16s | Intent: open_url | Command #1
+2026-04-24 16:50:09,350 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:50:09,515 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:50:09,916 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:50:15,374 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:50:15,391 | core.audio_capture | INFO | ✓ Recorded 85 chunks (5.7 seconds)
+2026-04-24 16:50:15,391 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:50:15,391 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:50:15,392 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:50:16,184 | core.stt_engine | INFO | ✓ Transcription completed in 0.79s: 'Open YouTube Music and Play Believer'
+2026-04-24 16:50:16,184 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:50:16,184 | core.llm_brain | INFO | Processing: 'Open YouTube Music and Play Believer'
+2026-04-24 16:50:16,184 | core.llm_brain | INFO | Music play command — song: 'believer'
+2026-04-24 16:50:16,184 | core.llm_brain | INFO | Intent: open_url | Params: {'url': 'https://music.youtube.com/search?q=believer', 'app_name': 'YouTube Music search for believer'}
+2026-04-24 16:50:16,606 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (open_url)
+2026-04-24 16:50:16,606 | core.system_executor | INFO | Executing intent: open_url with params: {'url': 'https://music.youtube.com/search?q=believer', 'app_name': 'YouTube Music search for believer'}
+2026-04-24 16:50:16,635 | core.system_executor | INFO | ✓ Opened URL: https://music.youtube.com/search?q=believer
+2026-04-24 16:50:16,636 | JARVIS.Main | INFO | System execution result: Opening YouTube Music search for believer, Sir.
+2026-04-24 16:50:16,636 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:50:16,637 | core.tts_engine | INFO | Speaking: "Opening YouTube Music search for believer, Sir."
+2026-04-24 16:50:21,217 | JARVIS.Main | INFO | Pipeline complete in 11.70s | Intent: open_url | Command #2
+2026-04-24 16:50:52,050 | core.wake_word | INFO | 🚨 Wake word detected (partial exact): 'jarvis'
+2026-04-24 16:50:52,220 | JARVIS.Main | INFO | PIPELINE STAGE 1: Audio Recording
+2026-04-24 16:50:52,621 | core.audio_capture | INFO | 🎤 Recording command...
+2026-04-24 16:50:57,818 | core.audio_capture | INFO | ✓ Silence detected, stopping recording
+2026-04-24 16:50:57,833 | core.audio_capture | INFO | ✓ Recorded 81 chunks (5.4 seconds)
+2026-04-24 16:50:57,834 | JARVIS.Main | INFO | PIPELINE STAGE 2: Speech-to-Text
+2026-04-24 16:50:57,834 | core.stt_engine | INFO | Converting audio bytes to numpy array...
+2026-04-24 16:50:57,834 | core.stt_engine | INFO | Sending audio to Whisper for transcription...
+2026-04-24 16:50:58,567 | core.stt_engine | INFO | ✓ Transcription completed in 0.73s: 'Tell me about my system status.'
+2026-04-24 16:50:58,567 | JARVIS.Main | INFO | PIPELINE STAGE 3: LLM Processing
+2026-04-24 16:50:58,567 | core.llm_brain | INFO | Processing: 'Tell me about my system status.'
+2026-04-24 16:50:58,567 | core.llm_brain | INFO | Intent: system_info | Params: {'query': 'Tell me about my system status.'}
+2026-04-24 16:50:58,888 | JARVIS.Main | INFO | PIPELINE STAGE 4: System Execution (system_info)
+2026-04-24 16:50:58,889 | core.system_executor | INFO | Executing intent: system_info with params: {'query': 'Tell me about my system status.'}
+2026-04-24 16:50:59,890 | core.system_executor | INFO | System info gathered: CPU: 6.7% usage, 8 cores at 2496MHz. RAM: 6.6GB of 7.8GB used (84.7%)
+2026-04-24 16:50:59,890 | JARVIS.Main | INFO | System execution result: CPU: 6.7% usage, 8 cores at 2496MHz. RAM: 6.6GB of 7.8GB used (84.7%)
+2026-04-24 16:50:59,890 | JARVIS.Main | INFO | PIPELINE STAGE 5: TTS Output
+2026-04-24 16:50:59,891 | core.tts_engine | INFO | Speaking: "CPU: 6.7% usage, 8 cores at 2496MHz. RAM: 6.6GB of 7.8GB use..."
+2026-04-24 16:51:12,928 | JARVIS.Main | INFO | Pipeline complete in 20.71s | Intent: system_info | Command #3
+2026-04-24 16:51:37,276 | JARVIS.Main | INFO | JARVIS SHUTDOWN SEQUENCE INITIATED
+2026-04-24 16:51:37,276 | core.tts_engine | INFO | Speaking: "Shutting down, Sir. It's been a pleasure."
+2026-04-24 16:51:42,073 | core.wake_word | INFO | Wake word detection stopped
+2026-04-24 16:51:42,073 | JARVIS.Main | INFO | ✓ Wake word detector stopped
+2026-04-24 16:51:42,073 | core.audio_capture | INFO | AudioCapture cleaned up
+2026-04-24 16:51:42,074 | JARVIS.Main | INFO | ✓ Audio capture cleaned up
+2026-04-24 16:51:42,074 | JARVIS.Main | INFO | SESSION SUMMARY:
+2026-04-24 16:51:42,074 | JARVIS.Main | INFO |   Duration: 2.7 minutes
+2026-04-24 16:51:42,074 | JARVIS.Main | INFO |   Wake words detected: 3
+2026-04-24 16:51:42,074 | JARVIS.Main | INFO |   Commands processed: 3
+2026-04-24 16:51:42,074 | JARVIS.Main | INFO |   Errors encountered: 0
+2026-04-24 16:51:42,074 | JARVIS.Main | INFO | JARVIS shutdown complete
